@@ -1,0 +1,55 @@
+'''Shape generator'''
+
+The pieces for a puzzle can have different shapes: rectangular, or with oval, rectangular or triangular fitting edges. You can also make other shapes by cutting parts of the image.
+
+
+<table align="center" width="170" border="0" cellpadding="5" cellspacing="0">
+<tr bgcolor="#dcea99">
+<td>[[Imatge:trenc1.gif]]</td>
+<td>[[Imatge:trenc2.gif]]</td>
+<td>[[Imatge:trenc3.gif]]</td>
+</tr>
+<tr align="center" bgcolor="#dcea99">
+<td>''Rectangular (predefined)''</td>
+<td>''Jigsaw with curved unions''</td>
+<td>''Jigsaw with rectangular unions''</td>
+</tr>
+</table>
+
+<table align="center" width="170" border="0" cellpadding="5" cellspacing="0">
+<tr bgcolor="#dcea99">
+<td>[[Imatge:trenc4.gif]]</td>
+<td>[[Imatge:trenc6.gif]]</td>
+</tr>
+<tr align="center" bgcolor="#dcea99">
+<td>''Jigsaw with triangular unions''</td>
+<td>''Cuts''</td>
+</tr>
+</table>
+
+
+The shapes of the pieces are established using the '''Shape generator''', from the menu Selection of shape from panel one which has 5 types of shapes.
+
+[[Imatge:formes1_en.gif |center| ]]
+
+
+The rectangle is the predefined shape which has no options for configurating.This type of shape is the most appropriate for interchangeable puzzles or hole puzzles.
+
+For the puzzles with curved, rectangular or triangular jigsaws, you can adjust the shape of the pieces by activating the window '''Properties of shape generator''' using this button [[Imatge:pr20.gif]]
+
+
+[[Imatge:formes2_en.gif |center| ]]
+
+
+From this window you can determine '''the height and width of the fitting edges''' and establish if you wish, the option '''random distribution'''. If this box is not ticked the shape of the pieces is the same for all the activities, depending on the established patterns.If the box is ticked the position of the fitting edges combine at random thus giving pieces of different shapes.
+
+An exception is the type of shape generator called '''Cuts'''. This tool allows you to define pieces with different shapes. They can be predefined geometric shapes (rectangular and elliptical) but you can also draw polygons amd change straight lines into arcs.
+
+This tool allows you to go over definate areas of an image to cut it into pieces for an activity. There are also tools for editing that allow copying, sticking, moving in a clockwise or anti-clockwise direction, shrinking or expanding.
+
+
+[[Imatge:formes3_en.gif |center| ]]
+
+
+We talked about the shape generator in relation to the puzzles but it can also be used in association activities, exploring games, indentification or information games.
+

@@ -1,0 +1,101 @@
+'''Creation of activities'''
+
+Once the project has been created and put into the necessary files in the media library, you can begin to create the activity using the third menu in JClic author; '''Activities'''.
+
+
+[[Imatge:opcions8_en.gif |centre| ]]
+
+
+On the lefthand side of the JClic author window there is a column where you can see the list of all the activities in the project. Here is where you can select the activity you wish to modify once it has been created.
+
+This menu contains a series of buttons and four more sections (tabs) with the pertinent buttons for the creation and/or modification of the activities.
+
+:'''Buttons:'''
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[Imatge:Pr12.gif |center|]]</td>
+<td>Add a new activity to the project.</td>
+</tr>
+
+<tr>
+<td>[[Imatge:Pr22.gif |center|]]</td>
+<td>Tries out the selected activity by opening a window similar to JClic´s. This window must be closed before continuing work in JClic author.
+</td>
+</tr>
+
+<tr>
+<td>[[Imatge:act00.gif |center|]]</td>
+<td>Moves the selected activity up or down in the list of activities.
+</td>
+</tr>
+
+<tr>
+<td>[[Imatge:act05.gif |center|]]</td>
+<td>Copies the selected activity.
+</td>
+</tr>
+
+
+<tr>
+<td>[[Imatge:act02.gif |center|]]</td>
+<td>Cuts the selected activity.
+</td>
+</tr>
+
+<tr>
+<td>[[Imatge:act01.gif |center|]]</td>
+<td>Sticks the selected activity.
+</td>
+</tr>
+
+<tr>
+<td>[[Imatge:act03.gif |center|]]</td>
+<td>Eliminates the selected activity.
+</td>
+</tr>
+
+<tr>
+<td>[[Imatge:act04.gif |center|]]</td>
+<td>CCopies some attributes of the actual activity to another by opening a window which allows you to choose which attributes you want to be copied and to which activity.
+</td>
+</tr>
+
+</table>
+
+
+:'''Tabs:'''
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[Imatge:act06_en.gif |center|]]</td>
+<td>Contains the tools to configurate different options in the activity such as the title, author, skin, buttons...
+</td>
+</tr>
+
+<tr>
+<td>[[Imatge:act07_en.gif |center|]]</td>
+<td>Contains the tools for establishing the aspect, size and position of the window where the activity takes place.
+</td>
+</tr>
+
+<tr>
+<td>[[Imatge:act08_en.gif |center|]]</td>
+<td>The content and form of the messages in the activity are established here.
+</td>
+</tr>
+
+</table>
+
+
+:These three menus are common to all the types of activities.
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[Imatge:act09_en.gif |act09.gif ]]/[[Imatge:act10_en.gif ]]</td>
+<td>The final menu has different tools depending on the type of activity that is being edited. They can be either Panel or Text.
+</td>
+</tr>
+
+</table>
+

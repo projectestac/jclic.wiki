@@ -1,0 +1,24 @@
+'''The reports server'''
+
+The JClic reports allow you to follow in detail the results obtained by the pupils when they do the activities.To see them you must click on the JClic button, which can have different aspects depending on the environment:
+
+
+[[Imatge:inform1.gif |center| ]]
+
+
+The following appears:
+
+
+[[Imatge:informe4_en.gif |center| ]]
+
+
+This system of reports gives information on the project which is being done at that moment. This information is lost when the session is finished. In the previous image some of the items that control the reports are shown.
+
+In this same report information is shown about the results of each one of the activities which has been done, but grouped together in blocks of sequences: 
+
+
+[[Imatge:informe5_en.gif |center| ]]
+
+
+These results can be stored and accumulated in a database, from where statistical information on the evolution of a pupil or group of pupils faced with several exercises throughout a period of time can be found. The module where the information is registered in a database is called '''JClic reports'''.
+

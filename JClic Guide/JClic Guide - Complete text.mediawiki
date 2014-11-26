@@ -1,0 +1,10 @@
+'''Complet text'''
+
+In the activities where a text has to be completed, certain parts of the text (letters, words, punctuation marks, sentences) are taken out and the user has to complete the text.
+
+When you begin this type of activity, the blocks marked as unknown elements disappear completely; only the remaining part of the document shows up in the game window. The pupil has to complete the text by writing what is necessary to complete it.The programme gives no clues as to where the missing text has to be filled in, or how many unknown elements have disappeared.
+
+The difference between this type of activity and gap filling activities is that in the latter, the pupil can only write in the defined spaces whereas in this type of activity, he/she is at liberty to write wherever they want and as much as they want.
+
+The evaluation must always be postponed: the pupil writes what he/she thinks is missing, goes over the text and when satisfied clicks on the correcting button which appears at the bottom of the window. This is when JClic evaluates the work, marks the possible errors and, if necessary, says how many unknown elements have not been resolved.
+

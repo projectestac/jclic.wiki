@@ -1,0 +1,31 @@
+'''Wordsearch'''	
+
+The objective of '''wordsearches''' is to find words hidden in a grid full of letters.To indicate that a word has been found it is necessary to click on the first letter and drag the cursor along the word to the last letter and click again. If the word is correct, it will be marked with another colour. (the inverse).
+The words can be hidden in any direction: horizontally, vertically or diagonally, from the right or the left.
+
+The JClic wordsearch can be simple or with related content. In the latter, the content of a second window appears as a word is found in the wordsearch. The content of the alternative content window can be text, image, sound or animation.
+
+The wordsearch is created in '''Panel A''', where the words which have to be found are placed. JClic does not combine the positions of the words at random but that part of the distribution that is indicated and filled in with letters. These are chosen at random in each game to be put into the empty boxes.
+
+
+[[Imatge:sopa1_en.gif |center| ]]
+
+
+If a '''wordsearch with related content''' is wanted '''Use panel B''' must be ticked to enable two panels: '''Panel A''', which corresponds to the wordsearch and '''Panel B''' where the content that has to appear is defined (images, sounds, animations...).
+
+
+[[Imatge:sopa2_en.gif |center| ]]
+
+
+As was done before in the puzzle activities, '''the distribution of the paneles''' and the '''number and size of the boxes''' can be defined.
+
+As well as writing the words into the wordsearch the list of hidden words must be put into the box on the right. This will be gone into in more detail in the practice session.
+
+
+[[Imatge:sopa3_en.gif |center| ]]
+
+
+It is very important to write the list of hidden words correctly as JClic cannot deduce which expressions are correct and which are not.
+
+If the activity uses panel B (where the hidden content is indicated) it is necessary to write the words in the same order in which they appear in the puzzle.
+

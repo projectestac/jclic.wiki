@@ -1,0 +1,132 @@
+'''The panels'''
+
+The final tab for the activities is, with the exception of text activities, '''Panel'''. The panel is the area which contains the real activity and it is here where the tools to create it are found.
+
+
+[[Imatge:plafons0_en.gif |center| ]]
+
+
+The difference to the anterior ones is that this tab is not the same for all the activities. The options it offers differ according to the activity.
+
+The text activities are an exception because when an activity of this type is created the tab '''Panel''' is in the tab '''Text'''. Everything relevant to this theme is detailed in module 4.
+
+An activity can have one or two panels, depending on the type.
+
+
+<table align="center" border="1" bordercolor="#3366cc" cellpadding="5" cellspacing="0" width="68%">
+        
+        <tr class="CTaula" bordercolor="#CCCCCC" align="left" bgcolor="#3366cc" valign="center"> 
+          <td class="titol2" colspan="2"><font color="#cccccc" size="2">TYPE</font></td>
+          <td class="titol2" width="185"><font color="#cccccc" size="2">NUMBER OF PANELS</font></td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" rowspan="2" valign="middle" width="68">Association</td>
+
+            <td class="text" valign="middle" width="67">simple</td>
+            <td class="text" width="185">2</td>
+          </tr>
+          <tr valign="top">
+            <td class="text" valign="middle" width="67">complex</td>
+            <td class="text" width="185">2</td>
+          </tr>
+
+          <tr valign="top">
+            <td class="text" colspan="2" valign="middle">Memory game </td>
+            <td class="text" width="185">1</td>
+          </tr>
+          <tr valign="top">
+            <td class="text" colspan="2" valign="middle">Exploring activity </td>
+            <td class="text" width="185">2</td>
+
+          </tr>
+          <tr valign="top">
+            <td class="text" colspan="2" valign="middle">Identification activity </td>
+            <td class="text" width="185">1</td>
+          </tr>
+          <tr valign="top">
+            <td class="text" colspan="2" valign="middle">Information screen </td>
+
+            <td class="text" width="185">1</td>
+          </tr>
+          <tr valign="top">
+            <td class="text" rowspan="3" valign="middle" width="68">puzzle </td>
+            <td class="text" valign="middle" width="67">double</td>
+            <td class="text" width="185">1, although there are two, panel B is where the pieces of the puzzle are placed. The distribution menu exists.</td>
+          </tr>
+
+          <tr valign="top">
+            <td class="text" valign="middle" width="67">exchange type </td>
+            <td class="text" width="185">1</td>
+          </tr>
+          <tr valign="top">
+            <td class="text" valign="middle" width="67">hole type </td>
+            <td class="text" width="185">1</td>
+
+          </tr>
+          <tr valign="top">
+            <td class="text" colspan="2" valign="middle">Written answers </td>
+            <td class="text" width="185">2</td>
+          </tr>
+          <tr valign="top">
+            <td class="text" colspan="2" valign="middle">Crossword</td>
+
+            <td class="text" width="185">2</td>
+          </tr>
+          <tr valign="top">
+            <td class="text" colspan="2" valign="middle">Wordsearch </td>
+            <td class="text" width="185">1, although there is the option of a second panel where the linked content appears.</td>
+</tr>
+</table>
+
+
+In the activities with two panels these are called A  and B, and in each of these, one works from a tab which is found when the tab Panel is selected.
+
+
+[[Imatge:plafons2_en.gif |center| ]]
+
+
+Whenever an activity has two panels or grids, the tab Distribution appears from which you can establish the position of the two panels in the game window.
+
+
+[[Imatge:plafons3_en.gif |center| ]]
+
+
+In the majority of activities the panel is divided into boxes. Each box  is independent to the others, has its own content and can have its own colour, style, etc.
+
+
+[[Imatge:plafons4_en.gif |center| ]]
+
+
+This panel for example has 4 boxes with completely different styles and content. You can establish a certain style for each box using the window Box content, which is opened by clicking on it.
+
+
+[[Imatge:plafons5_en.gif |center| ]]
+
+
+The changes made from the window Box content only affect the box where you are working and not the rest of the panel.
+The panels have common tools independent of whatever type of activity you are working on.
+
+
+[[Imatge:plafons1_en.gif |center| ]]
+
+
+These tools are:
+
+
+{| border="0" cellpadding="5" cellspacing="0"
+ 
+| [[Imatge:plafons6_en.gif |center|]] || The drop down list to select the type of shape generator.
+|- 
+| [[Imatge:plafons8.gif |center|]] || The buttons to determine the number of lines and columns the boxes will be distributed into.
+|- 
+| [[Imatge:plafons7.gif |center|]] || The buttons to determine the sizes (width and height in pixels) of the boxes. 
+|- 
+| [[Imatge:plafons11_en.gif |center|]] || The image button, which allows a background image to fill up the box. In this case the size of the image takes preference over the values indicated in the sizing box. 
+|- 
+| [[Imatge:plafons9_en.gif |center|]] || The activated option indicates that the boxes in the panel have a border.
+|- 
+| [[Imatge:plafons10_en.gif |center|]] || Style button. This allows you to determine the type, colour and size of the letters used, colour and type of border, background colour...
+All the characteristics decided upon in this button affect all the boxes in the panel.
+If you want one box to have a different style it must be established from the window which opens when you click on the box.
+|}
+

@@ -1,0 +1,41 @@
+'''The Media Library'''
+
+The media library is the warehouse for the multimedia resources in a Project.
+
+You can manage the images and other resources that are useful to the project from the media library.
+
+In the library's main window you can see miniatures of the images and the animated gif. The remaining materials are represented by an icon which indicates the type of resource.
+
+
+[[Imatge:mediateca2_en.gif |center| ]]
+
+
+From the library you can add, erase, or simply visualise the multimedia resources for the project by using the buttons at the top.
+
+
+{|  border="0" cellpadding="5" cellspacing="0"
+| [[Imatge:P3-4.gif |center| ]] || Add an image or a multimedia object to the library. 
+|- 
+| [[Imatge:Mediateca3.gif |center| ]] || Show a preview of the resource. 
+|- 
+| [[Imatge:Mediateca4.gif |center| ]] || Eliminate the selected resource if it is not being used in an activity.The erase button will not be active if the resource is being used in any of the activities in the project.
+|- 
+| [[Imatge:Mediateca5.gif |center| ]] || Updates all the resources and returns them to the media library with the recent modifications.
+|- 
+| [[Imatge:Mediateca7.gif |center| ]] || Extracts all the resources from the file jclic.zip and sends them to the project folder so as they can be edited for changes.
+|}
+
+
+When resources are added you can decide if you wish to see them all or only ones of a certain type. This facilitates the task when you work with many files.
+
+
+
+[[Imatge:mediateca8_en.gif |center| ]]
+
+
+At the bottom of the window you can find information on the properties of the resources,e.g. type of file, name, size and in which activity or activities they are being used. You also find the buttons to change the name, or the file, for another, and to extract and update the selected file.
+
+
+[[Imatge:mediateca6_en.gif |center| ]]
+<center>''Information offered in the media library on one of the files in the demo'' </center>
+

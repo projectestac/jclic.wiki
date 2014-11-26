@@ -1,0 +1,27 @@
+'''JClic Applet'''
+
+An '''applet''' is an interactive application which is in a webpage and which can be shown on any server which supports Java. When you open a webpage which contains a JClic project an applet starts up. The applet does the same job as JClic: it loads the data for the project, shows the activity sequences to the pupils and tests the outcome.
+
+JClic author allows the automatic creation of a webpage which, when loaded, shows an applet with the project that is being edited. The main difference between JClic and the applet is that in the first case the applications are downloaded and saved on the hard disk in the computer whereas an applet is designed to function with Internet, without anything being saved on the disk.
+
+There are two ways of inserting an applet into a webpage: by making it take up all the available space, or by specifying dimensions; width and height. In the first case the final size of the applet depends on the size of the window in the browser at any given moment. In the second case the applet can be side by side with other content (text, images etc.) on the same page.
+
+To create a webpage from JClic author go to '''Tools | Create webpage''', where you will see a dialogue box like this:
+
+
+[[Imatge:applet2_en.gif |center| ]]
+
+
+Look at the two options: make the applet the same size as the window or create it with exact dimensions. In the second case there is also the possibility of indicating the background colour, the alignment and the blocks of optional text which are shown above and below the applet.
+
+Once the page has been created, JClic author will ask you if you wish to open it. If affirmative, the Internet search engine will open from where you can see the result.
+
+This webpage is made in the same folder of the project and so, is only accesible from your computer. If you wish the page to be seen from any computer connected to Internet, you must publish it.
+
+To publish a webpage you need two things:
+
+:* '''A space on a web server''': Some free portals offer space for publishing your own webpages.There are also public organizations, councils and universities that offer space to their users.
+:* '''A programme for transferring files''': You can use any FTP programme.
+
+To publish the page you must transfer two files to the webspace: the JClic project (xxx.jclic.zip) and the html document (index.htm). You are recommended to make a folder for each project on the server, the same as you do on your computer, so as not to mix up the files. From here on, anyone who knows the name of the website can open the page and do the activities that the applet shows.
+
