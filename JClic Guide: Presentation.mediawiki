@@ -19,16 +19,14 @@ The objectives of JClic are:
 
 JClic consists of three applications: 
 
-* '''JClic'''
 
+* '''JClic'''
 This is the main programme and is used to see and execute the activities. It allows us to create and organise the project libraries and choose between different graphics environments and functions.
 
 * '''JClic Author'''
-
 This tool allows us to create, modify and try out JClic projects in a very intuitive visual environment immediately. It also offers the possibility of changing the packets made with Clic 3.0, the publication of activities on a webpage or the automatic creation of  files for the installation of projects JClic, to the newer format.
 
 * '''JClic reports'''
-
 A module that allows us to manage a database where the results obtained by the students are collected when they do the activities in the projects. The programme works online and also offers the possibility of producing statistical reports of the results.
 
 
@@ -36,5 +34,5 @@ The programming tool used is Java and the format wherein the data of the activit
 
 It is important to remark that in order to use JClic and create new activities it is not necessary to know how to programme with Java or write documents XML, the same as it was not necessary to know the language C++ to use Clic3.0.
 
-To use JClic you must have installed the version  1.3.1  of the Java Virtual Machine as well as a digital certificate and various complements. The first time that you visit a web that contains a JClic applet you must verify the existence of these components and if they are not present redirect  to a page where you can download them.
+To use JClic you must have installed the version  1.5 or later  of the Java Virtual Machine.
 
