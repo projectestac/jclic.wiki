@@ -1,7 +1,7 @@
 '''English'''
 * [[Jclic Guide|User's guide of JClic]]
 * [[JClic startup parameters]]
-* [[How to make a CD-ROM with_JClic_activities]]
+* [[How to make a CD-ROM with JClic activities]]
 * [[How to translate JClic into your language]]
 * [[How to design JClic skins]]
 
@@ -10,5 +10,5 @@
 
 '''Español'''
 * [[Guía de JClic|Guía del usuario de JClic]]
-* [[Guía de JClic Reports para_desarrolladores]]
+* [[Guía de JClic Reports para desarrolladores]]
 
