@@ -15,12 +15,12 @@ Going from one point to another in the sequence can be done in three ways:
 The aspect and position of the forward and back buttons can vary according to the visual environment we have selected for the user:
 
 
-[[Imatge:seq.gif |center| ]]
+[[seq.gif |center| ]]
 
 
 Another important button in JClic is the one which allows the activity to be restarted at any given moment:
 
-[[Imatge:seq2.gif |center| ]]
+[[seq2.gif |center| ]]
 
 
 Everything these buttons can do can also be done through the JClic menu Activity, and by using a combination of the keys Ctrl+Right - Ctrl+Left (arrows) y Ctrl+Enter (restart activity).
@@ -31,19 +31,19 @@ Everything these buttons can do can also be done through the JClic menu Activity
 The sequences are configurated from the tab '''Sequences''':
 
 
-[[Imatge:seq11_en.gif |center| ]]
+[[seq11_en.gif |center| ]]
 
 
 You can see here how, after creating several activities, they are distributed in sequence. Look at the example which is the project from module 4:
 
 
-[[Imatge:seq12_en.gif |center| ]]
+[[seq12_en.gif |center| ]]
 
 
 The elements on this list can be changed around, copied, eliminated etc., using the buttons on the tool bar: 
 
 
-[[Imatge:seq13.gif |center| ]]
+[[seq13.gif |center| ]]
 
 
 The use of the forward and back buttons are configured, for each element on the list, from the options panel on the right:
@@ -55,25 +55,25 @@ For example, in a packet which contains science we can mark the first activity t
 Firstly we prepare the activities and create a sequence listing all of them.The buttons on the tool bar will help us to add to or eliminate elements from the list as well as modifying their order.
 
 
-[[Imatge:seq30_en.gif |center| ]]
+[[seq30_en.gif |center| ]]
 
 
 Next we label important points in the sequence.To define a label you must select the element and write it in the text control on the right:
 
 
-[[Imatge:seq31_en.gif |center| ]]
+[[seq31_en.gif |center| ]]
 
 
 The next step is to adjust the working of the forward and back arrows. The possible actions are: '''Forward''' (or back), '''Pause''' (the button becomes inactive), '''Jump to''' a label, '''Return''' to the place where the last jump took place from, or '''Exit''' JClic:
 
 
-[[Imatge:seq32_en.gif |center| ]]
+[[seq32_en.gif |center| ]]
 
 
 In our case we have to make the following modifications:
 
 
-[[Imatge:seq33_en.gif |center| ]]
+[[seq33_en.gif |center| ]]
 
 
 '''Forward Button (forward arrow):'''

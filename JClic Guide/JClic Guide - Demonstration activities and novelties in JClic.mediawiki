@@ -6,11 +6,11 @@ In the [http://clic.xtec.cat clicZone] there are links which allow you to see th
 
 Once downloaded, from JClic you can initiate the example activities by clicking on the demo button.
 
-[[Imatge:demo1_en.gif ]]
+[[demo1_en.gif ]]
 
 On the initial screen you are offered the choice between taking a trip through the different types of activities in JClic or go through the novelties JClic offers you with respect to the anterior version Clic 3.0.
 
-[[Imatge:demo2_en.gif ]]
+[[demo2_en.gif ]]
 
 The first option shows examples of the different types of activities. It allows you to see and understand the various types of exercises you can make with the programme.
 

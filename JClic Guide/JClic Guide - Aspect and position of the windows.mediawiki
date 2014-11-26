@@ -6,7 +6,7 @@ Visually, the JClic activities are situated in two windows:
 * The game window, which is where the activity takes place. It is where the content of the panels is shown. There can be one or two panels depending on the activity and they can be anywhere in the main window.
 
 
-[[Imatge:finestra1_en.gif |center|]]
+[[finestra1_en.gif |center|]]
 
 
 Both have characteristics that can be modified from the tab Window. This tab is the same for all activities.
@@ -15,7 +15,7 @@ Both have characteristics that can be modified from the tab Window. This tab is 
 * '''Main Window'''
 
 
-[[Imatge:finestra2_en.gif |center|]]
+[[finestra2_en.gif |center|]]
 
 
 : In a new activity both windows are grey.
@@ -31,7 +31,7 @@ Both have characteristics that can be modified from the tab Window. This tab is 
 * '''Game Window'''.
 
 
-[[Imatge:finestra3_en.gif |center|]]
+[[finestra3_en.gif |center|]]
 
 
 :The game window has more options for configurating than the main window.

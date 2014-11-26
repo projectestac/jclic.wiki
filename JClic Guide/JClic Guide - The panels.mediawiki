@@ -3,7 +3,7 @@
 The final tab for the activities is, with the exception of text activities, '''Panel'''. The panel is the area which contains the real activity and it is here where the tools to create it are found.
 
 
-[[Imatge:plafons0_en.gif |center| ]]
+[[plafons0_en.gif |center| ]]
 
 
 The difference to the anterior ones is that this tab is not the same for all the activities. The options it offers differ according to the activity.
@@ -82,32 +82,32 @@ An activity can have one or two panels, depending on the type.
 In the activities with two panels these are called A  and B, and in each of these, one works from a tab which is found when the tab Panel is selected.
 
 
-[[Imatge:plafons2_en.gif |center| ]]
+[[plafons2_en.gif |center| ]]
 
 
 Whenever an activity has two panels or grids, the tab Distribution appears from which you can establish the position of the two panels in the game window.
 
 
-[[Imatge:plafons3_en.gif |center| ]]
+[[plafons3_en.gif |center| ]]
 
 
 In the majority of activities the panel is divided into boxes. Each box  is independent to the others, has its own content and can have its own colour, style, etc.
 
 
-[[Imatge:plafons4_en.gif |center| ]]
+[[plafons4_en.gif |center| ]]
 
 
 This panel for example has 4 boxes with completely different styles and content. You can establish a certain style for each box using the window Box content, which is opened by clicking on it.
 
 
-[[Imatge:plafons5_en.gif |center| ]]
+[[plafons5_en.gif |center| ]]
 
 
 The changes made from the window Box content only affect the box where you are working and not the rest of the panel.
 The panels have common tools independent of whatever type of activity you are working on.
 
 
-[[Imatge:plafons1_en.gif |center| ]]
+[[plafons1_en.gif |center| ]]
 
 
 These tools are:
@@ -115,17 +115,17 @@ These tools are:
 
 {| border="0" cellpadding="5" cellspacing="0"
  
-| [[Imatge:plafons6_en.gif |center|]] || The drop down list to select the type of shape generator.
+| [[plafons6_en.gif |center|]] || The drop down list to select the type of shape generator.
 |- 
-| [[Imatge:plafons8.gif |center|]] || The buttons to determine the number of lines and columns the boxes will be distributed into.
+| [[plafons8.gif |center|]] || The buttons to determine the number of lines and columns the boxes will be distributed into.
 |- 
-| [[Imatge:plafons7.gif |center|]] || The buttons to determine the sizes (width and height in pixels) of the boxes. 
+| [[plafons7.gif |center|]] || The buttons to determine the sizes (width and height in pixels) of the boxes. 
 |- 
-| [[Imatge:plafons11_en.gif |center|]] || The image button, which allows a background image to fill up the box. In this case the size of the image takes preference over the values indicated in the sizing box. 
+| [[plafons11_en.gif |center|]] || The image button, which allows a background image to fill up the box. In this case the size of the image takes preference over the values indicated in the sizing box. 
 |- 
-| [[Imatge:plafons9_en.gif |center|]] || The activated option indicates that the boxes in the panel have a border.
+| [[plafons9_en.gif |center|]] || The activated option indicates that the boxes in the panel have a border.
 |- 
-| [[Imatge:plafons10_en.gif |center|]] || Style button. This allows you to determine the type, colour and size of the letters used, colour and type of border, background colour...
+| [[plafons10_en.gif |center|]] || Style button. This allows you to determine the type, colour and size of the letters used, colour and type of border, background colour...
 All the characteristics decided upon in this button affect all the boxes in the panel.
 If you want one box to have a different style it must be established from the window which opens when you click on the box.
 |}

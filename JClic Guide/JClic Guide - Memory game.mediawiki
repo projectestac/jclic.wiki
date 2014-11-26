@@ -15,15 +15,15 @@ You can make three types of memory games.
 :In the panel each element is placed only once and when the activity starts, double the amount of boxes appear with each element repeated.
 
 
-[[Imatge:memo1_en.gif |center| ]]
+[[memo1_en.gif |center| ]]
 
 
 *Memory game with pairs formed by two boxes with different content.
 
-:One of the elements of each pair is put into each of the boxes of the panel and the other, in the same order, is put into the alternative content panel which is activated with the button [[Imatge:memo0_en.gif]].
+:One of the elements of each pair is put into each of the boxes of the panel and the other, in the same order, is put into the alternative content panel which is activated with the button [[memo0_en.gif]].
 
 
-[[Imatge:memo2_en.gif |center| ]]
+[[memo2_en.gif |center| ]]
 
 
 *Memory game with pairs formed of repeated fragments of an image which occupies all the panel and is divided into pieces.
@@ -32,5 +32,5 @@ You can make three types of memory games.
 
 
 
-[[Imatge:memo3_en.gif |center| ]]
+[[memo3_en.gif |center| ]]
 

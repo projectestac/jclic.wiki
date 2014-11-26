@@ -15,26 +15,26 @@ Once the new project has been created there is some information that it is advis
 
 All this information is introduced through the tab '''Project''' in JClic author.
 
-[[Imatge:Nou1_en.gif|center|]]
+[[Nou1_en.gif|center|]]
 
 
 This tab contains 4 sections.
 
 
-[[Imatge:Nou2_en.gif|center|]]
+[[Nou2_en.gif|center|]]
 
 
 {| border="0" cellpadding="5" cellspacing="0" class="wikitable" style="margin: 1em auto 1em auto" 
 |'''Description:''' Contains the boxes where you write the title and description of the Project. The Description box is where you write a short explanation on the content  of  the project. This section is very important as it helps to form an  idea of  the objectives and content of the activities. The description will be shown to the students who do the activities via one of  the  menus  on the screen when they activate the button "JClic.
- || [[Imatge:Nou03_en.gif|center|]] 
+ || [[Nou03_en.gif|center|]] 
 |- 
 |'''Creation :''' This contains the boxes where you introduce the author´s  name and other personal information, data on the centre which has participated and the date of creation and modifications. It is advisable to add another line in the section Revisions when you make any type of significative  modification in the original project e.g.when you make important modifications in a project made by someone else.The objective of this register is to elaborate a list of the different people who have taken part in the project and what exactly they have done.
- || [[Imatge:Nou02_en.gif|center|]]  
+ || [[Nou02_en.gif|center|]]  
 |- 
 |'''Descriptors:''' Contains the boxes where you introduce the information on the levels, educational cycles and areas to which the project is directed, on the descriptors and also the languages used.
-|| [[Imatge:Nou01_en.gif|center|]]  
+|| [[Nou01_en.gif|center|]]  
 |- 
 |'''User Interface:'''  From here you can define, if you wish, the skin i.e. the frame for the project, and decide if you want to change the sounds of events from the pre-defined ones.
- || [[Imatge:Nou00_en.gif|center|]]  
+ || [[Nou00_en.gif|center|]]  
 |}
 

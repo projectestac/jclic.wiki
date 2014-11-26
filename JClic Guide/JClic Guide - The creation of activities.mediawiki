@@ -5,7 +5,7 @@ JClic author is the JClic programme which allows you to create new activities in
 In the JClic author work area you can find the menu bar and the 4 tabs where the different programme tools are kept.
 
 
-[[Imatge:author1_en.gif |center| ]]
+[[author1_en.gif |center| ]]
 
 
 These tabs are:
@@ -15,7 +15,7 @@ These tabs are:
 * Activities: here is where the project activities are created or modified. This tab contains four sections (tabs)   three of which are the same for all types of activities ( Options, Window and Messages ) and one which varies depending on the activity which is being created or modified, the tab Panel.
 
 
-[[Imatge:author2_en.gif |center| ]]
+[[author2_en.gif |center| ]]
 
 
 * Sequences: Under the final tab in JClic author are the tools to create and modify the sequences in the activity. From here, the order in which the activities are presented and the use of the buttons in the activity  are  decided.
@@ -23,5 +23,5 @@ These tabs are:
 From the Tool Menu the options for configurating the  programme , the tools which allow you to create Web pages  and the programme installers are found.
 
 
-[[Imatge:author3_en.gif |center| ]]
+[[author3_en.gif |center| ]]
 
