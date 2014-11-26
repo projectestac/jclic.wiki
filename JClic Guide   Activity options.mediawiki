@@ -9,7 +9,7 @@ These characteristics are:
 * '''Description:''' Informs you of the type and name of the activity and allows you to make changes if you wish. The type changes are only possible between similar types of activities. Also contains a box where you can write a description of the activity.
 
 
-[[File:Opcions1_en.gif |center| ]]
+[[File:Opcions1_en.gif|center| ]]
 
 
 * '''Reports:''' Allows you to decide if or not you wish the results of the activity to be included in the user reports.It is advisable to leave this box unticked in those activities which are merely informative or that have some type of content irrelevant to the global evaluation of the project.
