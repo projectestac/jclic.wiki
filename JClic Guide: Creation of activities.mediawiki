@@ -92,7 +92,7 @@ This menu contains a series of buttons and four more sections (tabs) with the pe
 
 <table border="0" cellpadding="10" cellspacing="0">
 <tr>
-<td>[[/images/act09_en.gif |act09.gif ]]/[[act10_en.gif ]]</td>
+<td>[[/images/act09_en.gif |act09.gif ]]/[[/images/act10_en.gif ]]</td>
 <td>The final menu has different tools depending on the type of activity that is being edited. They can be either Panel or Text.
 </td>
 </tr>

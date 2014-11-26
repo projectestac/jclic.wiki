@@ -37,13 +37,9 @@ If the project was created using Clic, a second bar allows the old version to be
 Some projects have more bars to download the versiones JClic or Clic 3.0, as they have been translated into one or more languages. In each case information is given about the translator.
 
 
-<table align="center" border="0" cellpadding="10" cellspacing="0" width="400">
-<tr bgcolor="#dcea99">
-<td>[[/images/zonaclic3_en.gif]]</td>
-<td valign="top">This activity for example was created in Catalan using Clic 3.0. Later it was translated into Spanish. Both versions have been adapted to JClic. Each of the bars corresponds to a different version.</td>
-</tr>
-</table>
+This activity for example was created in Catalan using Clic 3.0. Later it was translated into Spanish. Both versions have been adapted to JClic. Each of the bars corresponds to a different version:
 
+[[/images/zonaclic3_en.gif]]
 
 The other sections of the web are: Clic 3.0, Community, Documents, Support, Tools and Search.
 
