@@ -1,103 +1,70 @@
-[[JClic_Guide:_Presentation | Presentation]]
+[[JClic Guide: Presentation|Presentation]]
 
-[[JClic_Guide:_Installing_the_programme | Installing the programme]]
+[[JClic Guide: Installing the programme|Installing the programme]]
 
-[[JClic_Guide:_Demonstration_activities_and_novelties_in_JClic | 
-Demonstration activities and novelties in JClic]]
+[[JClic Guide: Demonstration activities and novelties in JClic|Demonstration activities and novelties in JClic]]
 
-[[JClic_Guide:_Types_of_activities | 
-Types of Activities]]
+[[JClic_Guide:_Types_of_activities|Types of Activities]]
 
-[[JClic_Guide:_JClic | 
-JClic]]
+[[JClic_Guide:_JClic|JClic]]
 
-[[JClic_Guide:_The_creation_of_activities | 
-JClic Author]]
+[[JClic_Guide:_The_creation_of_activities|JClic Author]]
 
-:[[JClic_Guide:_The_creation_of_a_new_project | 
-The creation of a new project]]
+:[[JClic_Guide:_The_creation_of_a_new_project|The creation of a new project]]
 
-:[[JClic_Guide:_The_Media_Library | 
-The media library]]
+:[[JClic_Guide:_The_Media_Library|The media library]]
 
-:[[JClic_Guide:_Creation_of_activities | 
-Creation of activities]]
+:[[JClic_Guide:_Creation_of_activities|Creation of activities]]
 
-:::[[JClic_Guide:_Activity_options | 
-Options in the activity]]
+:::[[JClic_Guide:_Activity_options|Options in the activity]]
 
-:::[[JClic_Guide:_Aspect_and_position_of_the_windows | 
-Aspect and position of the windows in the activity]]
+:::[[JClic_Guide:_Aspect_and_position_of_the_windows|Aspect and position of the windows in the activity]]
 
-:::[[JClic_Guide:_Messages | 
-The messages]]
+:::[[JClic_Guide:_Messages|The messages]]
 
-:::[[JClic_Guide:_The_panels | 
-The panels]]
+:::[[JClic_Guide:_The_panels|The panels]]
 
-:::[[JClic_Guide:_The_puzzles | 
-The puzzles]]
+:::[[JClic_Guide:_The_puzzles|The puzzles]]
 
-:::[[JClic_Guide:_Shape_generator | 
-The Shape Generator]]
+:::[[JClic_Guide:_Shape_generator|The Shape Generator]]
 
-:::[[JClic_Guide:_Memory_game | 
-Memory Game]]
+:::[[JClic_Guide:_Memory_game|Memory Game]]
 
-:::[[JClic_Guide:_Wordsearch | 
-Wordsearch]]
+:::[[JClic_Guide:_Wordsearch|Wordsearch]]
 
-:::[[JClic_Guide:_Simple_and_complex_associations | 
-Simple and complex associations]]
+:::[[JClic_Guide:_Simple_and_complex_associations|Simple and complex associations]]
 
-:::[[JClic_Guide:_Exploring_activity | 
-Exploring activity]]
+:::[[JClic_Guide:_Exploring_activity|Exploring activity]]
 
-:::[[JClic_Guide:_Identification_Activity | 
-Identification Activity]]
+:::[[JClic_Guide:_Identification_Activity|Identification Activity]]
 
-:::[[JClic_Guide:_Information_Screen | 
-Information Screen]]
+:::[[JClic_Guide:_Information_Screen|Information Screen]]
 
-:::[[JClic_Guide:_Automatic_content_generation | 
-Automatic content generating]]
+:::[[JClic_Guide:_Automatic_content_generation|Automatic content generating]]
 
-:::[[JClic_Guide:_Text_activities | 
-Text activities]]
+:::[[JClic_Guide:_Text_activities|Text activities]]
 
-:::::[[JClic_Guide:_Fill-in_blanks | 
-Fill-in blanks]]
+:::::[[JClic_Guide:_Fill-in_blanks|Fill-in blanks]]
 
-:::::[[JClic_Guide:_Identify_elements | 
-Identify elements]]
+:::::[[JClic_Guide:_Identify_elements|Identify elements]]
 
-:::::[[JClic_Guide:_Order_elements | 
-Order elements]]
+:::::[[JClic_Guide:_Order_elements|Order elements]]
 
-:::::[[JClic_Guide:_Complet_text | 
-Complet text]]
+:::::[[JClic_Guide:_Complete_text|Complete text]]
 
-:::[[JClic_Guide:_Written_answer | 
-Written answer]]
+:::[[JClic_Guide:_Written_answer|Written answer]]
 
-:::[[JClic_Guide:_Crosswords | 
-Crosswords]]
+:::[[JClic_Guide:_Crosswords|Crosswords]]
 
-:[[JClic_Guide:_Sequencing_activities | 
-Sequencing activities]]
+:[[JClic_Guide:_Sequencing_activities|Sequencing activities]]
 
-[[JClic_Guide:_The_reports_server | 
-The reports server]]
+[[JClic_Guide:_The_reports_server|The reports server]]
 
-[[JClic_Guide:_JClic_Applet | 
-JClic Applet]]
+[[JClic_Guide:_JClic_Applet|JClic Applet]]
 
-[[JClic_Guide:_JClic_Project_installers | 
-JClic project installers]]
+[[JClic_Guide:_JClic_Project_installers|JClic project installers]]
 
-[[JClic_Guide:_Importing_activities_from_Clic_3.0_to_JClic | 
-Importing activities from Clic 3.0 to JClic]]
+[[JClic_Guide:_Importing_activities_from_Clic_3.0_to_JClic|Importing activities from Clic 3.0 to JClic]]
 
-[[JClic_Guide:_The_clicZone | 
-The clicZone]]
+[[JClic_Guide:_The_clicZone|The clicZone]]
 
