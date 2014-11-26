@@ -4,7 +4,7 @@ The first of the tabs which are found in '''Activities''' is '''Options'''. This
 
 From this tab you can define some of the characteristics which have already been seen in the tab '''Project'''. The difference is that the changes made in this tab only affect the activity that is being edited.
 
-[[Opcions1_en.gif]]
+[[File:Opcions1_en.gif]]
 
 These characteristics are:
 
