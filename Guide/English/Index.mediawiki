@@ -1,0 +1,5 @@
+''' Index '''
+
+This is just a test with MediaWiki syntax.
+
+This is a [[link|http://clic.xtec.cat]], mediaWiki style.
