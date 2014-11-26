@@ -9,7 +9,7 @@ There are two ways of inserting an applet into a webpage: by making it take up a
 To create a webpage from JClic author go to '''Tools | Create webpage''', where you will see a dialogue box like this:
 
 
-[[applet2_en.gif |center| ]]
+[[/images/applet2_en.gif |center| ]]
 
 
 Look at the two options: make the applet the same size as the window or create it with exact dimensions. In the second case there is also the possibility of indicating the background colour, the alignment and the blocks of optional text which are shown above and below the applet.

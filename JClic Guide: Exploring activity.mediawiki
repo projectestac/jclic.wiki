@@ -13,7 +13,7 @@ To create an exploring activity it is necessary to introduce through JClic autho
 Matching the content between the boxes in Panel A and Panel B is done from the tab '''Relationships''' of JClic author. The programme automatically relates the content in the following way:
 
 
-[[assoc10.gif |center| ]]
+[[/images/assoc10.gif |center| ]]
 
 
 You can vary the number of boxes in the panels and also the distribution of the relationships.

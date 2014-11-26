@@ -9,7 +9,7 @@ It is recommended that JClic projects start with an information screen. In only 
 You can also find projects that link an initial information screen containing the title page and credits to a second screen with a choice of activity sequences. In the design for the sequences, the final activity links up again with the initial screen so that the user can choose a different sequence.
 	
 
-[[assoc22.gif |center| ]]
+[[/images/assoc22.gif |center| ]]
 	
 
 From JClic author, the design options are the same as for the rest of the activities in this module.

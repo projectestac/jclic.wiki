@@ -11,7 +11,7 @@ These messages can contain text, images, sound, animations or a combination of t
 From the menu Messages in the activity and which is the same for all the activities, the type of message to appear and its content are established.
 
 
-[[missatges01_en.gif |center| ]]
+[[/images/missatges01_en.gif |center| ]]
 
 
 To edit a message first the messages must be marked for the activity.
@@ -19,7 +19,7 @@ To edit a message first the messages must be marked for the activity.
 Once activated, the space of each of the activities acts like a box and by clicking on this, the window Box Content opens, from where the corresponding content is established.
 
 
-[[missatges02_en.gif |center| ]]
+[[/images/missatges02_en.gif |center| ]]
 
 
 This window is the one which appears when a random box is clicked on (message box or panels). It contains the tools for introducing the text and deciding the style (type of letter, colour, size, shadow...), choosing an image, establishing a colour or background gradient or an active content.

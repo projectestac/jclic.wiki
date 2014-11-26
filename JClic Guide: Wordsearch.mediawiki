@@ -8,13 +8,13 @@ The JClic wordsearch can be simple or with related content. In the latter, the c
 The wordsearch is created in '''Panel A''', where the words which have to be found are placed. JClic does not combine the positions of the words at random but that part of the distribution that is indicated and filled in with letters. These are chosen at random in each game to be put into the empty boxes.
 
 
-[[sopa1_en.gif |center| ]]
+[[/images/sopa1_en.gif |center| ]]
 
 
 If a '''wordsearch with related content''' is wanted '''Use panel B''' must be ticked to enable two panels: '''Panel A''', which corresponds to the wordsearch and '''Panel B''' where the content that has to appear is defined (images, sounds, animations...).
 
 
-[[sopa2_en.gif |center| ]]
+[[/images/sopa2_en.gif |center| ]]
 
 
 As was done before in the puzzle activities, '''the distribution of the paneles''' and the '''number and size of the boxes''' can be defined.
@@ -22,7 +22,7 @@ As was done before in the puzzle activities, '''the distribution of the paneles'
 As well as writing the words into the wordsearch the list of hidden words must be put into the box on the right. This will be gone into in more detail in the practice session.
 
 
-[[sopa3_en.gif |center| ]]
+[[/images/sopa3_en.gif |center| ]]
 
 
 It is very important to write the list of hidden words correctly as JClic cannot deduce which expressions are correct and which are not.

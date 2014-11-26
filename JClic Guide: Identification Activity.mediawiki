@@ -5,13 +5,13 @@ In the identification activities there is only one group of information. To solv
 When the answer is correct, the content of the box disappears or an alternative piece of information appears.
 
 
-[[assoc11_en.gif |center| ]]
+[[/images/assoc11_en.gif |center| ]]
 
 
 To edit an identification activity so as to indicate the boxes that reunite the specified condition click on the grid found in the tab Relations:
 
 
-[[assoc12_en.gif |center| ]]
+[[/images/assoc12_en.gif |center| ]]
 
 
 There can be as many boxes as you wish. Obviously, at least one box must have the right condition because if not, the activity would be impossible to solve. There can be as many boxes marked as you wish.

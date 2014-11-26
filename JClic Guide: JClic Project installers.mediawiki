@@ -18,7 +18,7 @@ The installation file is only a guide to tell JClic how to do these four operati
 In JClic author, the menu '''Tools | Create project installer...''' opens the dialogue window Edit project installer script, where all these variables can be configured:
 
 
-[[instal1_en.gif |center| ]]
+[[/images/instal1_en.gif |center| ]]
 
 
 In the list '''Files to be copied'''  it is only necessary to include the main project file (which has the extension'''.jclic.zip'''). As we have already seen, this file usually contains all the necessary elements for doing the activities, unless the opposite has been indicated in an element in the media library. In this case the "free" files must be added to the list.
@@ -28,7 +28,7 @@ The icon for the start button will automatically have JClic on it if it is left 
 The '''label''' consists of a short text which fits onto the start button and must not be able to be confused with other JClic projects installed in the library. The description can be a slightly longer sentence which will be seen when the mouse pauses for a moment on the button:
 
 
-[[biblio12_en.gif |center| ]]
+[[/images/biblio12_en.gif |center| ]]
 
 
 In this image the label is "Halloween" and the description "Happy halloween! "

@@ -35,7 +35,7 @@ The button '''Configuration''' opens the window '''Content Generator Editor''':
 This is where you decide what type of mental arithmatic operations you want to put into the activity you are editing:
 
 
-[[assoc13_en.gif |center| ]]
+[[/images/assoc13_en.gif |center| ]]
 
 
 <table>

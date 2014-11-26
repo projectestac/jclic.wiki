@@ -9,7 +9,7 @@ To use the mini applications it is necessary to install an up-to-date version of
 The Java engine 1.3.1 only functions correctly in computers which have the following minimum requirements.
 
 
-[[requeriments_en.gif |center| ]]
+[[/images/requeriments_en.gif |center| ]]
 
 
 If it is installed on computers with lower minimums, the application yield will be very deficient.
@@ -23,7 +23,7 @@ In the section '''JClic | Downloading and installation''' you can find the butto
 Once this is done, you can execute the programmes as often as you need them, from the control window of Java WebStart, the icons which you will find on your desktop and the menu Start .Connection to Internet is only necessary the first time you activate the applications.
 
 
-[[insta1_en.gif |center| ]]
+[[/images/insta1_en.gif |center| ]]
 
 
 From here JClic, JClic author and the example activities are installed as well as the module JClic reports, which is not used in this course.

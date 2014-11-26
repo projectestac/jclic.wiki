@@ -3,7 +3,7 @@
 The [http://clic.xtec.cat clicZone] is the reference web for Clic and JClic and so it is obligatory to visit it if you are interested in being up to date with everything related to the programme.
 
 
-[[zonaclic.gif |center| ]]
+[[/images/zonaclic.gif |center| ]]
 
 
 The web, which is available in three languages, is made up of different sections:
@@ -23,7 +23,7 @@ There is also an option for asking the search engine to include projects with mi
 The more fields that can be filled in, the more meticulous the results of the search. 
 
 
-[[zonaclic2_en.gif |center| ]]
+[[/images/zonaclic2_en.gif |center| ]]
 
 
 Once the search is completed, a list containing the activitites appears. The list gives information relevant to the area, language and level of each project
@@ -39,7 +39,7 @@ Some projects have more bars to download the versiones JClic or Clic 3.0, as the
 
 <table align="center" border="0" cellpadding="10" cellspacing="0" width="400">
 <tr bgcolor="#dcea99">
-<td>[[zonaclic3_en.gif]]</td>
+<td>[[/images/zonaclic3_en.gif]]</td>
 <td valign="top">This activity for example was created in Catalan using Clic 3.0. Later it was translated into Spanish. Both versions have been adapted to JClic. Each of the bars corresponds to a different version.</td>
 </tr>
 </table>

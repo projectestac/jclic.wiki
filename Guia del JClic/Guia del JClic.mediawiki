@@ -1,5 +1,0 @@
-''' Inici '''
-
-Provant la sintaxi mediawiki.
-
-Això és un enllaç a [[link|http://clic.xtec.cat]], fet amb estil MediaWiki.

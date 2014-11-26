@@ -23,11 +23,11 @@ The panel Text has two tabs from where you can access all the functions that def
 
 '''Content:'''
 
-[[text7_en.gif ]]
+[[/images/text7_en.gif ]]
 
 '''Style:'''
 
-[[text5_en.gif ]]
+[[/images/text5_en.gif ]]
 
 
 The  '''evaluation''' of the activities is a unique characteristic of this type of activity and can be done in two ways: by correcting the user's answers immediately they are written (immediate evaluation), or by waiting until the whole exercise has been done and then clicking on the button in the lower part of the game window (postponed evaluation).

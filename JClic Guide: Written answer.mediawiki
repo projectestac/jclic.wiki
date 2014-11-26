@@ -5,7 +5,7 @@ This type of activity has a visual aspect similar to the exploring activities: a
 There must be at least one answer for each of the boxes in panel A, and the correct answers must be written in the assigned box in the grid in panel B. The answers in this file have to be written in the same order as the questions in panel A, as we did in the exploring activities:
 
 
-[[assoc10.gif |center|]]
+[[/images/assoc10.gif |center|]]
 
 
 The programme never shows the content of panel B: it only uses it to decide if the answers given by the user are correct.

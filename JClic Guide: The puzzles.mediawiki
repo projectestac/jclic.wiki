@@ -7,19 +7,19 @@ There are three types of puzzles: double, interchangeable or hole.
 *The '''double puzzle'''  has two panels on the screen. One shows the information but out of order, and the other is empty. This is where the content of the first panel is taken to put the information in order. The order in which the pieces are transferred is not important if the final information is in the correct order. To move the pieces of the puzzle you must click on one to select it and then drag it to the place it should go.
 
 
-[[trenc7.gif |center| ]]
+[[/images/trenc7.gif |center| ]]
 
 
 * In the '''interchangeable puzzle'''  all the information is also out of order.The difference is that there is only one panel, and to reconstruct the puzzle you must change the pieces from one place to another until it is solved. As in the previous puzzle, to move the pieces you click on the chosen one and drag it to the appropriate place.
 
 
-[[trenc8.gif |center| ]]
+[[/images/trenc8.gif |center| ]]
 
 
 * The '''hole puzzle'''  has only one panel where the pieces are out of order, plus one empty space. The content of this space, which the programme chooses at random, is the last piece to be put in place once the puzzle is solved. This content appears to the right of the space. The movements of the pieces are restricted .You can only move a piece which is next to the empty space, and so this makes the puzzle the most difficult of the three, especially if the content does not consist of images or if there is a large number of pieces. To move the pieces you only have to click on the one you have chosen and this will change places with the empty space which must always be next to it.
 
 
-[[trenc9.gif |center| ]]
+[[/images/trenc9.gif |center| ]]
 
 
 '''Making the puzzles'''
@@ -27,7 +27,7 @@ There are three types of puzzles: double, interchangeable or hole.
 At the moment of creating a puzzle you must decide which type you want to do; ''double puzzle'', ''interchangeable puzzle'' or ''hole puzzle''.
 
 
-[[trenc10_en.gif |center| ]]
+[[/images/trenc10_en.gif |center| ]]
 
 
 Later on you can change the type if you want from the tab '''Options''' in the activity..
@@ -35,7 +35,7 @@ Later on you can change the type if you want from the tab '''Options''' in the a
 Whatever type of puzzle you decide upon, the options of the '''Panel''' will be the same. 
 
 
-[[trenc12_en.gif |center| ]]
+[[/images/trenc12_en.gif |center| ]]
 
 
 The content of the puzzle can be graphics or text or a combination of the two. The '''graphic content''' is chosen using the button Image and the '''text content''' is introduced directly into each box..
@@ -45,19 +45,19 @@ The '''distribution''' of the panels can only chamge in the double puzzle becaus
 There are 4 options for the distribution of the panels the double puzzles. Panel A always corresponds to the pieces that have to be put in order and panel B to the solution. However, from JClic author and even though you change the option you will only see one panel. To see the effect of the different ways of distributing the panels you must open the activity in the test window.
 
 
-[[Trenc13.gif |center|]]
+[[/images/Trenc13.gif |center|]]
 
 
-[[Trenc14.gif |center|]]
+[[/images/Trenc14.gif |center|]]
 
 
-[[Trenc15.gif |center|]]
+[[/images/Trenc15.gif |center|]]
 
 
 <table align="center" width="500" border="0" cellspacing="0">
 <tr bgcolor="#dcea99">
-<td>[[Trenc16.gif |center|]]</td>
-<td>[[Trenc17.gif |center|]]</td>
+<td>[[/images/trenc16.gif |center|]]</td>
+<td>[[/images/trenc17.gif |center|]]</td>
 </tr>
 </table>
 
@@ -71,7 +71,7 @@ When you make a puzzle you can also determine:
 When you design a puzzle which contains an image and has rectangular pieces (the most adequate for interchangeable and hole puzzles), you must take into account that there may be identical pieces of background with the same colour. You must be careful and make sure that no two boxes contain exactly the same content as this means that although the puzzle is solved, the programme detects that some pieces are out of place. Here is an example:
 
 
-[[Trenc0.gif |center|]]
+[[/images/trenc0.gif |center|]]
 
 
 In this puzzle, the four corner boxes have exactly the same content: the colour of the background. If you do not modify the image or change the number of lines and columns it will be difficult for the programme to accept that the puzzle is solved as these four pieces could be changed around indefinately.
