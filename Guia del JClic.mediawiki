@@ -1,0 +1,72 @@
+[[Guia del JClic: Presentació]]
+
+[[Guia del JClic: Instal·lació del programa]]
+
+[[Guia del JClic: Activitats de demostració i novetats del JClic]]
+
+[[Guia del JClic: Tipus d'activitats]]
+
+[[Guia del JClic: El JClic]]
+
+[[Guia del JClic: El JClic Autor]]
+
+:[[Guia del JClic: Creació d'un nou projecte]]
+
+:[[Guia del JClic: La mediateca]]
+
+:[[Guia del JClic: Creació d'activitats]]
+
+:::[[Guia del JClic: Opcions de l'activitat]]
+
+:::[[Guia del JClic: Aspecte i posició de les finestres]]
+
+:::[[Guia del JClic: Els missatges]]
+
+:::[[Guia del JClic: Els plafons]]
+
+:::[[Guia del JClic: Les caselles]]
+
+:::[[Guia del JClic: Els puzles]]
+
+:::[[Guia del JClic: El generador de formes]]
+
+:::[[Guia del JClic: El joc de memòria]]
+
+:::[[Guia del JClic: Les sopes de lletres]]
+
+:::[[Guia del JClic: Associacions simples i complexes]]
+
+:::[[Guia del JClic: Activitat d'exploració]]
+
+:::[[Guia del JClic: Activitat d'identificació]]
+
+:::[[Guia del JClic: Pantalla d'informació]]
+
+:::[[Guia del JClic: Generació automàtica de continguts]]
+
+:::[[Guia del JClic: Les activitats de text]]
+
+:::::[[Guia del JClic: Omplir forats]]
+
+:::::[[Guia del JClic: Identificar elements]]
+
+:::::[[Guia del JClic: Ordenar elements]]
+
+:::::[[Guia del JClic: Completar text]]
+
+:::[[Guia del JClic: Resposta escrita]]
+
+:::[[Guia del JClic: Els mots encreuats]]
+
+:[[Guia del JClic: Les seqüències d'activitats]]
+
+:[[Guia del JClic: El servidor d'informes]]
+
+:[[Guia del JClic: L'applet JClic]]
+
+:[[Guia del JClic: Instal·ladors de projectes JClic]]
+
+:[[Guia del JClic: Importar activitats del Clic 3.0 a JClic]]
+
+:[[Guia del JClic: La zonaClic]]
+

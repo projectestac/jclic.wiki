@@ -1,0 +1,6 @@
+'''Identificar elements'''
+
+En la identificació d'elements, l'usuari ha d'assenyalar amb un clic de ratolí determinades paraules, lletres, xifres, símbols o signes de puntuació que en el moment de dissenyar l'exercici s'hagin definit com a incògnites.
+
+L'avaluació d'aquest tipus d'activitat ha de ser sempre diferida. En fer clic al botó de correcció el programa marca visualment les lletres o paraules incorrectament assenyalades i, si cal, informa del nombre d'elements que encara no han estat trobats.
+

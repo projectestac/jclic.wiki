@@ -1,0 +1,26 @@
+'''Los mensajes'''
+
+Las actividades JClic pueden contener tres tipos de mensajes:
+
+:* un mensaje inicial, que aparece cuando empieza la actividad y a menudo informa de lo que se tiene que hacer;
+:* un mensaje final, que se muestra sólo cuando se ha resuelto la actividad, y
+:* un mensaje de error, que puede aparecer en las actividades que tienen limitados el tiempo o el número de intentos. 
+
+Estos mensajes pueden contener texto, imágenes, sonido, animaciones, o bien una combinación de estos recursos.
+
+Desde la pestaña '''Mensajes''' de la actividad, que es igual para todos los tipos de actividades, se establece qué mensajes tienen que aparecer y qué contenido tienen que tener.
+
+
+[[/images/missatges01_es.gif]]
+
+
+Para editar un mensaje primero se tiene que activar marcando qué mensajes tiene que contener la actividad.
+
+Una vez activados, el espacio de cada uno de los mensajes se comporta como una casilla y haciendo clic encima suyo se abre la ventana de '''Contenido de la casilla''', desde donde se establece el contenido correspondiente. 
+
+
+[[/images/missatges02_es.gif]]
+
+
+Esta ventana es la que aparece cuando se hace clic encima de cualquier casilla, tanto de los mensajes como de los paneles, y contiene las herramientas para introducir texto y determinar su estilo (tipo de letra, color, tamaño, sombra ...), escoger una imagen, establecer un color o gradiente de fondo o determinar un contenido activo.
+

@@ -1,0 +1,36 @@
+'''Activitats de demostració i novetats del JClic'''
+
+La millor manera de començar a conèixer el JClic és examinar les activitats d'exemple.
+
+Des del JClic s'inicien les activitats d'exemple amb el botó que conté la icona de la Demo.
+
+[[/images/Boto_demo.jpg | Botó demo]]
+
+A la pantalla inicial es pot triar entre fer un recorregut pels diferents tipus d'activitats que permet el JClic, o fer un repàs a les novetats que presenta el JClic respecte al Clic 3.0 (versió anterior del programa ).
+
+[[/images/Demo2.gif | Demo]]
+
+La primera opció presenta exemples dels diferents tipus d'activitats. Permet donar un cop d'ull i entendre les diferents modalitats d'activitats que es poden fer amb el programa. Aquest curs vol aprofundir en la creació de cadascun dels tipus d'activitat.
+ 
+La segona opció mostra exemples de possibilitats que no oferia el Clic 3.0, però que estan disponibles amb el JClic.
+
+Aquestes novetats són les següents:
+
+*'''Ús de JPG, PNG, GIFs animats i pel·lícules Flash'''. Els tipus de fitxers que es podien fer servir amb el Clic 3.0 eren molt limitats, amb el JClic les possibilitats són molt més àmplies i es poden utilitzar diferents elements multimèdia, com arxius de so i vídeo amb diferents formats. 
+
+*'''Generadors de formes'''. Fins ara tots els trencaclosques de les activitats Clic tenien forma rectangular. Amb el JClic les peces poden tenir diferents formes gràcies al generador de formes.
+
+*'''Entorns gràfics d'usuari'''. El JClic permet l'ús de diferents entorns d'usuari, que actuen com a "pells" o "disfresses" del programa. Els entorns d'usuari consisteixen en un disseny gràfic de les finestres, botons i comptadors, i un document XML que descriu el seu comportament i distribució en la pantalla. Cada projecte JClic (o cada activitat dins d'un projecte) pot utilitzar un entorn diferent.
+
+*'''Sons d'events'''. El programa porta uns sons per defecte que s'activen amb determinades accions com pot ser l'encert o l'error. Aquests sons es poden canviar per una activitat o un projecte determinats i posar un joc propi de sons d'events.
+
+*Altres noves característiques de les activitats:
+
+;: - Possibilitat d'establir un temps màxim per a resoldre l'activitat.
+;: - Activitats que permeten un nombre màxim d'intents.
+;: - Forçar la resolució dels elements d'una activitat en un ordre determinat.
+;: - Activitats de memòria amb dos conjunts d'informació.
+;: - Millores visuals.
+;: - Incrustació de fonts TrueType en els projectes JClic.
+;: - Ús de colors amb canal alfa (semitransparències).
+

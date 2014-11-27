@@ -1,0 +1,16 @@
+'''Pantalla de información'''	
+
+Es una sola parrilla que tiene asociada una información que tanto puede ser la entrada a un proyecto como un contenido multimedia.
+
+Sirve, en muchos casos, para mostrar una determinada información que hace falta que el usuario lea, mire o escuche antes de continuar con el resto de actividades.
+
+Es muy recomendable que los proyectos JClic se inicien con una pantalla de información. En una sola casilla puede constar el título y el autor e ilustrar gráficamente el contenido del proyecto. También se puede iniciar con una pantalla de información con diferentes casillas que se refieran a diversos niveles o diferentes recorridos.
+
+Incluso se encuentran proyectos que vinculan una primera pantalla de información, a modo de carátula y créditos, con una segunda de elección de secuencias de actividades. En el diseño de la secuencia, la última actividad enlaza con esta pantalla de información inicial a fin de que el usuario escoja otra secuencia.
+
+
+[[/images/assoc22.gif]]
+
+
+Desde JClic autor, las opciones de diseño son iguales que para el resto de actividades de este módulo.
+

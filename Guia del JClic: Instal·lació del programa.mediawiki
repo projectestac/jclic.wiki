@@ -1,0 +1,32 @@
+'''Instal·lació del programa'''
+
+El JClic s'ha creat amb una eina de programació anomenada "Java", que permet el funcionament de les aplicacions en diversos tipus d'ordinadors, sistemes operatius i navegadors. Les aplicacions Java™ que es troben dins d'una pàgina web s'anomenen applets (miniaplicacions de Java).
+
+Per raons de seguretat, les miniaplicacions del JClic porten una signatura digital que garanteix que han estat creades per l'equip de desenvolupament del JClic i no realitzen accions contràries a la privacitat o integritat de les dades del vostre ordinador.
+
+Per utilitzar les miniaplicacions cal instal·lar una versió actualitzada del motor Java™, preparar-lo per a reconèixer la signatura digital del JClic i afegir-hi un mòdul addicional per a sons MP3 i seqüències de vídeo digital.
+
+El motor Java 1.3.1 només funciona correctament en ordinadors que compleixin els següents requisits mínims:
+
+
+[[/images/Requeriments.gif|center| | Requisits mínims]]
+
+
+Si s'instal·la en ordinadors amb prestacions inferiors, el rendiment de les aplicacions serà molt deficient.
+
+Un cop instal·lat el motor Java, la manera més fàcil de posar en marxa les aplicacions que formen el JClic és mitjançant el Java WebStart.
+
+Tant l'instal·lador del motor de Java™, com el Java WebStart i el certificat es troben al CD-ROM "Eines i Seminaris - Materials de formació 2004" distribuït pel Departament d'Educació a tots els centres educatius de Catalunya.
+
+La instal·lació del JClic es fa des de la web zona Clic.
+
+A la secció JClic | Descàrrega i instalació, es troben els botons des d'on es descarregaran els programes que quedaran instal·lats a l'ordinador.
+
+Un cop fet això es poden engegar les vegades que calgui, tant des de la finestra de control del Java WebStart com mitjançant les icones que s'hauran creat a l'escriptori i al menú inici si així s'indica. La connexió a Internet només és necessària la primera vegada que s'activen les aplicacions.
+
+
+[[/images/zonaclic1.gif|center| | zonaClic]]
+
+
+Des d'aquí s'instal·len tant el JClic, el JClic Autor i les activitats d'exemple. Més endavant es podrà instal·lar també el JClic Reports, que en el moment de redactar aquests materials es trobava en fase de desenvolupament.
+

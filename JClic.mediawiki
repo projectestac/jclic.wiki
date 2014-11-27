@@ -10,5 +10,5 @@
 
 '''Español'''
 * [[Guía de JClic|Guía del usuario de JClic]]
-* [[Guía de JClic Reports para desarrolladores]]
+* [[JClic Reports: Guía para desarrolladores]]
 

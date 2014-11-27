@@ -1,0 +1,18 @@
+'''Crucigramas'''
+
+Esta modalidad de actividad es una variante interactiva de los pasatiempos de las revistas y los diarios. El objetivo es ir rellenando el tablero de palabras a partir de sus definiciones. Las definiciones pueden ser textuales, gráficas o sonoras. El programa muestra automáticamente las definiciones tanto verticales como horizontales de las dos palabras que se cruzan en la posición donde se encuentre el cursor en cada momento.	
+
+Los crucigramas se tienen que diseñar antes de introducir las entradas, aunque siempre se pueden hacer modificaciones sobre la actividad en JClic autor.
+
+Cuando se edita una actividad de crucigramas, JClic autor muestra en la pestaña '''Panel''' el siguiente entorno a trabajo:
+
+
+[[/images/text6_es.gif]]
+
+
+El '''Panel A''' es donde se compone la actividad. En cada casilla se inserta la letra conveniente para formar la definición. Los separadores de definiciones se dejan sin resolver. Si los crucigramas no tienen una figura regular (por ejemplo, un rectángulo), se puede hacer que los separadores sean transparentes, aunque al hacer la edición sí que se tiene que hacer encima de esta figura.
+
+Es conveniente escribir este panel antes de pasar a la otra parrilla.
+
+El '''Panel B''' es donde se lee, se ve o se escucha la definición. Hay la misma entrada para todas las letras de la definición.
+

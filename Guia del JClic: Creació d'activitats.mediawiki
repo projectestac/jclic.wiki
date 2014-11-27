@@ -1,0 +1,99 @@
+'''Creació d'activitats'''
+
+Un cop creat el projecte i col·locats a la mediateca els arxius necessaris, es pot passar a crear l'activitat des de la tercera pestanya del JClic Autor, la d'Activitats.
+
+[[/images/Opcions8.gif]]
+
+A la part esquerra de la finestra del JClic Autor hi ha una columna on es pot veure el llistat de totes les activitats del projecte. És aquí on se selecciona l'activitat que es vol modificar un cop està creada.
+
+Aquesta pestanya conté una sèrie de botons i quatre apartats (pestanyes) més amb les eines per a la creació i/o modificació d'activitats.
+
+:'''Botons:'''
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[/images/Pr12.gif]]</td>
+<td>Afegeix una nova activitat al projecte.</td>
+</tr>
+
+<tr>
+<td>[[/images/Pr22.gif]]</td>
+<td>Prova el funcionament de l'activitat seleccionada obrint una finestra similar a la del JClic. Aquesta finestra s'ha de tancar per poder continuar treballant amb el JClic Autor.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act00.gif]]</td>
+<td>Mou l'activitat seleccionada amunt o avall en el llistat d'activitats.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act05.gif]]</td>
+<td>Copia l'activitat seleccionada.
+</td>
+</tr>
+
+
+<tr>
+<td>[[/images/act02.gif]]</td>
+<td>Retalla l'activitat seleccionada.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act01.gif]]</td>
+<td>Enganxa l'activitat seleccionada.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act03.gif]]</td>
+<td>Elimina l'activitat seleccionada.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act04.gif]]</td>
+<td>Copia a altres activitats alguns atributs de l'activitat actual obrint una finestra que permet seleccionar quins atributs són els que es volen copiar, i a quina o quines activitats del projecte.
+</td>
+</tr>
+
+</table>
+
+
+:'''Pestanyes:'''
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[/images/act06.gif]]</td>
+<td>Conté les eines per configurar diverses opcions de l'activitat, com el títol, autor, pell, botons,...
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act07.gif]]</td>
+<td>Conté les eines per establir l'aspecte, mida i posició de la finestra on transcorre l'activitat.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act08.gif]]</td>
+<td>Des d'aquí s'estableix el contingut i la forma dels missatges de l'activitat.
+</td>
+</tr>
+
+</table>
+
+
+:Aquestes tres pestanyes són comunes a tots els tipus d'activitats.
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[/images/act09.gif |act09.gif ]]/[[/images/act10.gif ]]</td>
+<td>La darrera pestanya té eines diferents segons el tipus d'activitat que s'estigui editant. Pot portar les etiquetes '''Plafó''' o '''Text'''.
+</td>
+</tr>
+
+</table>
+

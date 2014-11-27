@@ -1,0 +1,26 @@
+'''Omplir forats'''
+
+En aquesta modalitat es seleccionen en un text determinades paraules, lletres i frases que s'amaguen o s'encobreixen i l'usuari ha de completar-les. La resolució de cadascun dels elements amagats es pot plantejar de maneres diferents:
+
+
+:* escrivint en un espai buit (forat en blanc) que pot omplir-se amb caràcters triats prèviament,
+:* corregint una expressió inicial que conté errades,
+:* seleccionant d'una llista desplegable diverses respostes possibles.
+
+
+Les incògnites poden portar associada una finestra emergent d'ajuda que pot contenir un missatge, una imatge, una animació... L'aparició d'aquesta finestra d'ajuda es pot activar en diferents moments:
+
+
+:* de manera automàtica, en iniciar-se l'activitat de text,
+:* quan s'escriu una resposta que conté algun error,
+:* a petició de l'usuari, prement F1.
+
+
+Es pot definir també un ajuda no visual, com és la interpretació de so.
+
+En totes aquestes ajudes es pot fixar un retard i un temps màxim per a la seva aparició.
+
+L'avaluació de les activitats d'omplir forats pot ser immediata o diferida, i en ambdós casos es pot fer que el Clic intenti detectar quines lletres o paraules són les que provoquen un error dins d'una resposta i les destaqui amb un canvi de color. També hi ha, però, la possibilitat que es limiti a dir si la resposta és correcta o no, sense donar més pistes d'on pot estar l'error.
+
+En aquest tipus d'activitats es recomana prémer sempre la tecla Retorn (o la fletxa de cursor endavant) després d'haver escrit la resposta a cada un dels forats; així el JClic sap que s'ha acabat d'escriure i pot procedir a avaluar la resposta.
+

@@ -1,0 +1,100 @@
+Creación de actividades
+
+Una vez creado el proyecto y colocados en la mediateca los archivos necesarios, se puede pasar a crear la actividad desde la tercera pestaña de JClic autor, la de '''Actividades'''.
+
+
+[[/images/opcions8_es.gif]] 
+
+
+En la parte izquierda de la ventana de JClic autor hay una columna donde se puede ver el listado de todas las actividades del proyecto. Es aquí donde se selecciona la actividad que se quiere modificar una vez está creada.
+
+Esta pestaña contiene una serie de botones y cuatro apartados (pestañas) más con las herramientas para la creación y/o modificación de actividades.
+
+
+:'''Botones'''
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[/images/Pr12.gif |center|]]</td>
+<td>Añade una nueva actividad al proyecto.</td>
+</tr>
+
+<tr>
+<td>[[/images/Pr22.gif |center|]]</td>
+<td>Prueba el funcionamiento de la actividad seleccionada abriendo una ventana similar a la de JClic. Esta ventana se tiene que cerrar para poder continuar trabajando con el JClic autor.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act00.gif |center|]]</td>
+<td>Mueve la actividad seleccionada arriba o abajo en el listado de actividades.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act05.gif |center|]]</td>
+<td>Copia la actividad seleccionada.
+</td>
+</tr>
+
+
+<tr>
+<td>[[/images/act02.gif |center|]]</td>
+<td>Recorta la actividad seleccionada.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act01.gif |center|]]</td>
+<td>Pega la actividad seleccionada.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act03.gif |center|]]</td>
+<td>Elimina la actividad seleccionada.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act04.gif |center|]]</td>
+<td>Copia a otras actividades algunos atributos de la actividad actual abriendo una ventana que permite seleccionar qué atributos son los que se quieren copiar, y a cuál o qué actividades del proyecto.
+</td>
+</tr>
+
+</table>
+
+
+:'''Pestañas:'''
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[/images/act06_es.gif |center|]]</td>
+<td>Contiene las herramientas para configurar diversas opciones de la actividad, como el título, autor, piel, botones...
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act07_es.gif |center|]]</td>
+<td>Contiene las herramientas para establecer el aspecto, tamaño y posición de la ventana donde transcurre la actividad.
+</td>
+</tr>
+
+<tr>
+<td>[[/images/act08_es.gif |center|]]</td>
+<td>Desde aquí se establece el contenido y la forma de los mensajes de la actividad.
+</td>
+</tr>
+
+</table>
+
+
+:Estas tres pestañas son comunes a todos los tipos de actividades.
+
+<table border="0" cellpadding="10" cellspacing="0">
+<tr>
+<td>[[/images/act09_es.gif]]/[[/images/act10.gif ]]</td>
+<td>LLa última pestaña tiene herramientas diferentes según el tipo de actividad que se esté editando. Puede llevar las etiquetas '''Panel''' o '''Texto'''.
+</td>
+</tr>
+

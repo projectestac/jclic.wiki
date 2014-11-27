@@ -1,0 +1,10 @@
+'''Completar texto'''
+
+En las actividades de completar texto se hacen desaparecer determinadas partes de un escrito (letras, palabras, signos de puntuación, frases) y el usuario tiene que completarlo.
+
+Cuando se inicia una actividad de completar texto los bloques marcados como incógnitas desaparecen totalmente, mostrándose en la ventana de juego el resto del documento. La función del alumno es completarlo, escribiendo lo que falta allí donde haga falta. El programa no da ninguna pista de donde tiene que ir el texto que falta, ni de cuántas incógnitas han desaparecido.
+
+A diferencia de las actividades de rellenar agujeros, donde al alumno sólo se lo deja escribir en unas determinadas zonas (los agujeros), en las actividades de completar texto tiene libertad absoluta para escribir donde quiera y con la extensión que desee.
+
+La evaluación siempre tiene que ser diferida: el alumno escribe lo que cree que falta, revisa el ejercicio y, cuando cree que lo tiene bien, hace clic en el botón de corregir la actividad que aparece a la parte inferior de la ventana. En este momento, JClic evalúa el trabajo hecho, marca los posibles errores y, si hace falta, informa del número de incógnitas que no se han resuelto.
+

@@ -1,0 +1,47 @@
+'''Aspecto y posición de las ventanas'''
+
+Visualmente, las actividades de JClic se sitúan en dos ventanas:
+
+* La ventana principal, que agrupa todos los elementos y puede tener diferentes colores, texturas o imágenes de fondo.
+* La ventana de juego, que es la zona donde se desarrolla la actividad. Es donde se muestra el contenido de los paneles, que pueden ser uno o dos según el tipo de actividad y pueden estar situados en cualquier lugar de la ventana principal.
+
+
+[[/images/finestra1_es.gif]]
+
+
+Tanto la una como la otra tienen unas características que se pueden modificar desde la pestaña Ventana. Esta pestaña es igual sea cuál sea el tipo de actividad.
+
+
+*'''Ventana principal'''
+
+
+[[/images/finestra2_es.gif]]
+
+
+: En una nueva actividad las dos ventanas son de color gris.
+: El programa permite cambiar el gris de la ventana principal por:
+
+:: un '''color de fondo''' sólido del cual se puede establecer la opacidad, es decir, se puede hacer que sea más o menos transparente;
+:: un '''gradiente''', estableciendo el color inicial y el final y las veces que se quiere que el gradiente se repita en la superficie que ocupe, así como su orientación;
+:: una '''imagen''', que puede aparecer centrada o en mosaico.
+
+También se pueden hacer combinaciones entre las diferentes posibilidades, por ejemplo, una imagen centrada con un color de fondo diferente del gris o con un gradiente.
+
+
+*'''Ventana de juego'''
+
+
+[[/images/finestra3_es.gif]]
+
+
+:La ventana de juego tiene más opciones de configuración que la principal.
+:Las características que se pueden definir en la ventana de juego son:
+
+
+
+::* El color de fondo, bien por un color sólido o bien por un gradiente.
+::* Establecer que sea totalmente transparente, dejando ver por completo lo que tiene detrás, es decir, la ventana principal.
+::* Si tiene que tener o no una línea de borde alrededor.
+::* El tamaño del margen alrededor a los objetos.
+::* La posición, dado que la ventana de juego está centrada, por defecto, en la ventana principal. Esta posición centrada se puede cambiar por una posición absoluta y determinar el lugar exacto donde tiene que ir definiendo los valores de X y Y. Estos valores se miden desde la esquina superior izquierda de la ventana principal excepto en un caso especial: cuando la ventana principal tiene una imagen que no está en mosaico. En este único caso las coordenadas se miden desde la esquina superior izquierda de la imagen. Sean cuáles sean las medidas indicadas en esta sección, JClic siempre intentará recolocar la ventana de juego si cae fuera del área de la ventana principal, ni que sea parcialmente.
+

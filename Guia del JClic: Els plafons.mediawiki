@@ -1,0 +1,133 @@
+'''Els plafons'''
+
+La darrera pestanya de les activitats és, excepte a les activitats de text, la pestanya Plafó. El plafó és l'àrea que conté l'activitat pròpiament dita i és aquí on es troben les eines per crear-la.
+
+
+[[/images/plafons0.gif]]
+
+
+A diferència de les anteriors, aquesta pestanya no és igual per a totes les activitats, sinó que ofereix unes opcions o unes altres en cadascuna de les activitats.
+
+Les activitats de text són un cas a part, ja que quan es crea una activitat d'aquest tipus en comptes de la pestanya '''Plafó''' hi ha la pestanya '''Text'''. Tot el que fa referència a aquest tema es veurà amb detall al mòdul 4.
+
+Una activitat pot tenir un plafó o dos, depenent de quin tipus sigui.
+
+
+      <table align="center" border="1" bordercolor="#3366cc" cellpadding="5" cellspacing="0" width="68%">
+        
+        <tr class="CTaula" bordercolor="#CCCCCC" align="left" bgcolor="#3366cc" valign="center"> 
+          <td class="titol2" colspan="2"><font color="#cccccc" size="2">TIPUS</font></td>
+          <td class="titol2" width="185"><font color="#cccccc" size="2">NOMBRE DE 
+            PLAFONS </font></td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" rowspan="2" valign="middle" width="68">Associació </td>
+
+          <td class="text" valign="middle" width="67">simple</td>
+          <td class="text" width="185">2</td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" valign="middle" width="67">complexa</td>
+          <td class="text" width="185">2</td>
+        </tr>
+
+        <tr valign="top"> 
+          <td class="text" colspan="2" valign="middle">Joc de memòria</td>
+          <td class="text" width="185">1</td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" colspan="2" valign="middle">Activitat d'exploració</td>
+          <td class="text" width="185">2</td>
+        </tr>
+
+        <tr valign="top"> 
+          <td class="text" colspan="2" valign="middle">Activitat d'identificació</td>
+          <td class="text" width="185">1</td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" colspan="2" valign="middle">Pantalla d'informació</td>
+          <td class="text" width="185">1</td>
+        </tr>
+
+        <tr valign="top"> 
+          <td class="text" rowspan="3" valign="middle" width="68">puzle </td>
+          <td class="text" valign="middle" width="67">doble</td>
+          <td class="text" width="185">1, encara que en té dos no té a pestanya del plafó B ja que aquest només té la funció de ser el lloc on s'han d'anar col·locant les peces del puzle. El que sí té és la pestanya de distribució.</td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" valign="middle" width="67">d' intercanvi</td>
+          <td class="text" width="185">1</td>
+
+        </tr>
+        <tr valign="top"> 
+          <td class="text" valign="middle" width="67">de forat</td>
+          <td class="text" width="185">1</td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" colspan="2" valign="middle">Resposta escrita</td>
+          <td class="text" width="185">2</td>
+
+        </tr>
+        <tr valign="top"> 
+          <td class="text" colspan="2" valign="middle">Mots encreuats</td>
+          <td class="text" width="185">2</td>
+        </tr>
+        <tr valign="top"> 
+          <td class="text" colspan="2" valign="middle">Sopa de lletres</td>
+          <td class="text" width="185">1, encara que té l'opció 
+            d'un segon plafó on apareix el contingut associat.</td></tr>
+</table>
+
+
+
+En les activitats que tenen dos plafons aquests s'anomenen '''A''' i '''B''', i en cadascun dels plafons es treballa des d'una pestanya que es troba en seleccionar la pestanya '''Plafó''' de l'activitat.
+
+
+[[/images/plafons2.gif]]
+
+
+Sempre que una activitat té dos plafons o graelles també apareix la pestanya '''Distribució''', des de la qual s'estableix la posició dels plafons en la finestra de joc.
+
+
+[[/images/plafons3.gif]]
+
+
+En la majoria d'activitats el plafó està dividit en caselles. Cada '''[[Jclic:ca_-_Guia_del_JClic_-_Les_caselles | Casella]]''' és independent de les altres, té el seu propi contingut i pot tenir unes característiques pròpies de color, estil, etc
+
+
+[[/images/plafons4.gif]]
+
+
+Aquest plafó, per exemple, té 4 caselles amb continguts i estils completament diferents. Es pot establir un estil determinat per a una casella, independentment de les altres, des de la finestra de '''[[Jclic:ca_-_Guia_del_JClic_-_Les_caselles | Contingut de la casella]]''', que s'obre clicant damunt seu.
+
+
+[[/images/plafons5.gif]]
+
+
+Els canvis fets des de la finestra de Contingut de la casella afecten només la casella en què s'està treballant, i no a la resta del plafó.
+
+Els plafons tenen eines comunes independentment del tipus d'activitat que es tracti. 
+
+
+[[/images/plafons1.gif]]
+
+
+Aquestes eines són:
+
+{| border="0" cellpadding="5" cellspacing="0"
+ 
+| [[/images/plafons6.gif]] || La llista desplegable per seleccionar el tipus de generador de formes. 
+|- 
+| [[/images/plafons8.gif]] || Els botons per determinar el nombre de files i nombre de columnes en que es distribueixen les caselles. 
+|- 
+| [[/images/plafons7.gif]] || Els botons per determinar les mides (amplada i alçada en píxels) de les caselles. 
+|- 
+| [[/images/plafons11.gif]] || El botó d'imatge, que permet posar una imatge de fons que omplirà tota l'àrea del plafó. En aquest cas prevalen sempre les dimensions de la imatge, i s'ignoren els valors indicats a les caselles de mides. 
+|- 
+| [[/images/plafons9.gif]] || L'opció activada indica que les caselles del plafó estan envoltades per una vora. 
+|- 
+| [[/images/plafons10.gif]] || Botó d'Estil, que permet determinar el tipus, color i mida de la lletra, color i mida de la vora, color de fons....
+Totes les característiques que es determinin des d'aquest botó afectaran totes les caselles del plafó.
+Si es vol que alguna casella tingui un estil diferent s'ha d'establir des de la finestra que s'obre clicant damunt seu. 
+|}
+

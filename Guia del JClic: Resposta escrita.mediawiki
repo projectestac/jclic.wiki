@@ -1,0 +1,26 @@
+'''Resposta escrita'''
+
+Aquest tipus d'activitat presenta un aspecte visual semblant a les de la modalitat d'exploració: mostren tot el contingut del plafó A i només una casella del plafó B, on l'usuari haurà d'escriure el text que consideri oportú per a la casella d'A que es trobi seleccionada en cada moment.
+
+Hi ha d'haver com a mínim una resposta per a cada una de les caselles d'A, i les respostes correctes s'han d'escriure en una casella de text que s'assigna a la graella B. Les respostes d'aquest fitxer s'han d'escriure en el mateix ordre que s'hagi seguit per a les preguntes d'A, igual que en les activitats d'exploració:
+
+
+[[/images/assoc10.gif]]
+
+
+El programa no arriba a mostrar el contingut del plafó B en cap moment: només l'utilitza per comprovar que les respostes donades per l'usuari siguin correctes.
+
+Si una casella admet més d'una resposta correcta cal indicar-ho separant totes les possibilitats per una barra vertical dins de la mateixa línia de text. Per exemple, la línia de text:
+
+
+<table align="center" border="0" cellpadding="5" cellspacing="0">
+<tr bgcolor="#dcea99">
+<td>Bici|Bicicleta|Velo</td>
+</tr>
+</table>
+
+
+... farà que el programa doni per bona qualsevol de les tres respostes. La barra vertical s'obté amb la combinació de tecles ''AltGr + 1''.
+
+Per avaluar les respostes el programa no té en compte si s'han escrit en majúscules o en minúscules. Els accents i els signes de puntuació sí cal escriure'ls correctament.
+

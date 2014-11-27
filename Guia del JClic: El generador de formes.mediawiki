@@ -1,0 +1,55 @@
+El generador de formes
+
+Les peces dels puzles poden tenir diferents formes: peces rectangulars, o bé amb encaixos que poden ser ovalats, rectangulars o triangulars. També es poden definir altres formes retallant parts de la imatge. 
+
+<table align="center" width="170" border="0" cellpadding="5" cellspacing="0">
+<tr bgcolor="#dcea99">
+<td>[[/images/trenc1.gif]]</td>
+<td>[[/images/trenc2.gif]]</td>
+<td>[[/images/trenc3.gif]]</td>
+</tr>
+<tr align="center" bgcolor="#dcea99">
+<td>''Rectangulars (vénen donats per defecte)''</td>
+<td>''Encaixos amb unió ovalada''</td>
+<td>''Encaixos amb unió rectangular''</td>
+</tr>
+</table>
+
+<table align="center" width="170" border="0" cellpadding="5" cellspacing="0">
+<tr bgcolor="#dcea99">
+<td>[[/images/trenc4.gif]]</td>
+<td>[[/images/trenc6.gif]]</td>
+</tr>
+<tr align="center" bgcolor="#dcea99">
+<td>''Encaixos amb unió triangular''</td>
+<td>''Retalls ''</td>
+</tr>
+</table>
+
+
+Les formes de les peces s'estableixen amb el generador de formes, triant des del menú de Selecció del tipus de generador de formes del plafó un dels 5 tipus d'encaixos.
+
+
+[[/images/formes1.gif]]
+
+
+Per defecte ve definit el rectangular, que no té cap opció per configurar. Aquest tipus de generador de formes és el més adequat per a puzles d'intercanvi o de forat.
+
+Als encaixos amb unions ovalada, rectangular i triangular es pot ajustar la forma de les peces activant la finestra Propietats del generador de formes amb el botó [[/images/pr20.gif]]
+
+
+[[/images/formes2.gif]]
+
+
+Des d'aquesta finestra es poden determinar '''l'alçada i l'amplada de les dents''' i establir si es vol o no l'opció de '''distribució aleatòria'''. Si aquesta casella no està marcada, la forma de les peces és la mateixa a totes les activitats, segons uns patrons establerts. Si està marcada la posició de les dents es combina aleatòriament donant peces de formes diferents.
+
+Un cas a part és el tipus de generador de formes anomenat '''Retalls'''. Aquesta eina permet definir peces amb diverses formes. Poden ser formes geomètriques predefinides (rectangles i el·lipses), però també permet dibuixar polígons i transformar les línies rectes d'aquests en corbes.
+
+Aquesta eina permet, per exemple, resseguir àrees concretes d'una imatge per convertir-les en peces d'una activitat. També disposa d'eines d'edició per copiar, enganxar, girar o contreure i expandir.
+
+
+[[/images/formes3.gif]]
+
+
+En aquest document s'ha parlat del generador de formes en relació als puzles, però també es pot utilitzar en activitats d'associació, exploració, identificació o informació.
+

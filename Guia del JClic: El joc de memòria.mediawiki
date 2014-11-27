@@ -1,0 +1,36 @@
+'''El joc de memòria'''
+
+En les activitats de joc de memòria s'han d'anar descobrint parelles d'elements iguals o relacionats entre ells, que es troben amagats. En cada tirada es destapen un parell de peces que es tornen a amagar si no fan parella. L'objectiu és destapar totes les parelles.
+
+Cada una de les caselles del plafó on es construeix el joc pot contenir un recurs (imatge, so o animació) o bé un text.
+
+Les caselles que formen les parelles poden tenir el mateix contingut, o bé continguts diferents relacionats entre ells i que poden ser de diferents tipus.
+
+Quan es construeix l'activitat, des del JClic Autor només es veuen la meitat de les caselles que tindrà el joc, és a dir una casella per parella. Per tant, un joc de memòria de 6 parelles tindrà 12 caselles, però al plafó on es construeix només se'n veuran 6.
+
+Es poden crear tres tipus de jocs de memòria:
+
+:*  Joc de memòria amb parelles d'elements iguals.
+
+::Al plafó es posa cada element una sola vegada i en posar en marxa l'activitat apareixen el doble de caselles amb els elements repetits.
+
+
+[[/images/Memo1.gif]]
+
+
+:*  Joc de memòria amb parelles formades per dues caselles amb contingut diferent.
+
+::Un dels elements de cada parella s'introdueix a cadascuna de les caselles del plafó i l'altre, en el mateix ordre, al plafó de contingut alternatiu que s'activa amb el botó [[/images/Memo0.gif ]]
+
+
+[[/images/Memo2.gif]]
+
+
+
+:*  Joc de memòria amb parelles formades per fragments repetits d'una imatge que ocupa tot el plafó i queda dividida en trossos.
+
+::Se selecciona la imatge des del botó Imatge del plafó i automàticament queda dividit en tantes peces com caselles tingui el plafó. En executar l'activitat cada tros de la imatge apareixerà dos cops.
+
+
+[[/images/Memo3.gif]]
+

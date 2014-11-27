@@ -1,0 +1,108 @@
+'''JClic'''
+
+El programa principal de JClic permite ver y ejecutar las actividades desde el disco duro (o desde la red) sin necesidad de estar conectados a Internet.
+
+Utiliza un formato homogéneo para presentar las actividades en el que se diferencian diversas zonas:
+
+
+[[/images/Player1_es.jpg]]
+
+
+* La '''ventana principal''' agrupa todos los elementos. Puede tener distintos colores, texturas o imágenes de fondo.
+* La '''ventana de juego''' es la zona en la que se desarrolla la actividad. Muestra los contenidos de los paneles. Puede contener uno o dos paneles según el tipo de actividad, y éstos pueden estar situados en cualquier lugar de la ventana principal.
+* La '''caja de mensajes''' acostumbra a aparecer en la parte inferior de la pantalla. Las actividades pueden tener tres tipos de mensajes: un mensaje inicial, que se muestra al inicio, un mensaje final, que aparece únicamente al resolver la actividad, y un mensaje de error, que únicamente puede llegar a aparecer en las actividades que tengan limitados el tiempo o el número máximo de intentos. Estos mensajes pueden contener texto, imágenes, sonido, animaciones o una combinación de estos recursos.
+* Los '''botones''' permiten acceder a diversas funciones: pasar a la actividad anterior o a la siguiente, repetir la actividad, pedir ayuda para solucionarla, acceder a información adicional o ver los informes de usuario. Los botones pueden tener aspectos diferentes y estar situados en un lugar distinto en función de la piel (o entorno visual) que esté utilizando JClic.
+
+
+[[/images/Player2_es.gif]]
+
+
+
+
+
+
+* Los '''contadores''' indican el número de aciertos, intentos y tiempo. Acostumbran a aparecer a la derecha de la caja de mensajes.
+
+
+[[/images/Player3_es.gif]]
+
+
+En el momento de crear las actividades se puede decidir que algunos de los contadores y/o botones no estén activos.
+
+* La '''barra de estado''', en la parte inferior, nos informa si la actividad está activa o se está cargando. A su derecha un icono nos informa también sobre si el sonido de la actividad está o no activado. Haciendo clic en este icono podemos activar o desactivar temporalmente el sonido.
+
+
+{| | border="0" cellspacing="20" cellpadding="0" class="wikitable" style="margin: 1em auto 1em auto" 
+
+| [[/images/Player4.gif|center| ]] || [[/images/Player5.gif|center| ]]
+|- 
+| ''con sonido'' || ''sin sonido'' 
+|}
+
+
+* La piel, o entorno visual, es el marco en el que se muestran las actividades. Hay diversas pieles para escoger, que se diferencian en el diseño, el color y el aspecto y situación de los botones y contadores. La piel de JClic puede ser definida por el usuario, pero si la actividad lleva una definida se mantendrá ésta.
+* La barra de menús, siempre en la parte superior de la ventana principal, permite acceder a las diferentes funciones para utilizar las actividades y para configurar el programa.
+
+
+[[/images/Player6_es.gif]]
+
+
+Las opciones más importantes de la barra de menús son:
+
+{| border="1" cellpadding="5" cellspacing="0" class="wikitable" style="margin: 1em auto 1em auto" 
+| [[/images/Player7_es.gif|center| ]] || '''Archivo:''' Desde ahí se pueden abrir archivos (que se encuentran en el ordenador en el que se esté trabajando, en la red local o en Internet) y cerrar el programa.
+|- 
+| [[/images/Player8_es.gif|center| ]] || '''Actividad:''' Las flechas verdes Siguiente y Anterior permiten moverse por las secuencias de actividades (equivalen a los botones de paso de actividad), de la misma manera que la opción Reiniciar equivale al botón para volver a hacer la actividad.
+La flecha Volver lleva al último menú por el que hayamos pasado.
+Desde aquí se puede acceder también a la información y a la ayuda de la actividad (en caso de que tengan) y a los informes de usuario (de nuevo se encuentran menús equivalentes a los botones)
+Desde Sonidos se puede activar o desactivar el sonido de la actividad.
+|- 
+| [[/images/Player9_es.gif|center| ]] || '''Herramientas:''' El menú de Configuración contiene 5 pestañas desde las cuales se pueden configurar algunos aspectos del programa.
+
+[[/images/Player10_es.gif|center|]] 
+
+
+Desde '''Seguridad''' 
+
+
+[[/images/Player11_es.gif|center|]] 
+
+se puede poner una contraseña para proteger la configuración establecida y las bibliotecas de proyectos que se hayan creado.
+Desde General se puede escoger el aspecto, la piel y el idioma de JClic.
+
+
+[[/images/Player12_es.gif|center|]] 
+
+
+El "aspecto" permite elegir entre diversas maneras de mostrar los menús y botones del programa.
+
+La piel escogida determinará el marco con que se visualizan las actividades, con respecto al diseño, color y aspecto y situación de los botones y contadores, siempre que la actividad que está en marcha no tenga una piel definida por el autor.
+
+El cambio de idioma afecta a los menús y botones del programa, no de la actividad.
+
+Desde la pestaña '''Multimedia''' se puede configurar el sistema multimedia y activar o desactivar los sonidos de eventos.
+
+
+[[/images/Player13_es.gif|center|]] 
+
+
+Por último, desde la pestaña '''Bibliotecas''' se pueden crear, borrar o editar bibliotecas de proyectos.
+
+Las '''bibliotecas''' son los almacenes donde se guardan los proyectos de actividades JClic. Las bibliotecas se pueden organizar en carpetas, en las que se situan los botones que permitiran poner en marcha los proyectos.
+
+Des de el '''Menú Herramientas | Bibliotecas''' se accede al diálogo de selección de la biblioteca de proyectos.
+
+[[/images/Player14_es.gif|center|]] 
+
+
+Con el botón '''Editar''' de la ventana de '''Selección de la biblioteca de proyectos''' se accede a una ventana desde la que se pueden crear, borrar o modificar carpetas e iconos.
+
+
+[[/images/Player16_es.gif|center|]] 
+
+|- 
+| [[/images/Player15_es.gif|center|]]  || '''Ayuda:''' Proporciona información sobre JClic, el proyecto y la actividad que esté abierta. También muestra los informes de progreso e información técnica sobre el sistema Java.
+|- 
+
+|}
+

@@ -1,0 +1,20 @@
+'''Activitat d'identificació'''
+
+En l'activitat d'identificació només es presenta un conjunt d'informació. Per resoldre aquesta activitat s'han de prémer les caselles que acompleixen la condició que s'especifica en el missatge. La informació de les caselles i els missatges poden ser de text, sonores, gràfiques, musicals i d'animació, o una combinació de diferents tipus.
+
+L'encert de la resposta es verifica amb la desaparició del contingut de la casella o bé amb l'aparició d'un contingut alternatiu:
+
+
+[[/images/assoc11.gif]]
+
+
+En editar una activitat d'identificació, per poder assenyalar les caselles que reuneixen la condició desitjada s'utilitza la premuda d'aquestes graelles en la pestanya Relacions del Plafó:
+
+
+[[/images/assoc12.gif]]
+
+
+Poden haver-hi tantes caselles marcades com es vulgui. Evidentment, hi ha d'haver com a mínim una casella que compleixi la condició, ja que altrament resultaria impossible resoldre l'activitat.
+	
+L'ús de la pestanya '''Plafó''' és el mateix que amb les associacions simples i complexes.
+

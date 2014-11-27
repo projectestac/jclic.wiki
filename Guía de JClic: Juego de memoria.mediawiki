@@ -1,0 +1,35 @@
+'''Juego de memoria'''
+
+En las actividades de '''juego de memoria''' se tienen que ir descubriendo parejas de elementos iguales o relacionados entre ellos, que se encuentran escondidos. En cada tirada se destapan un par de piezas que se vuelven a esconder si no hacen par. El objetivo es destapar todas las parejas.
+
+Cada una de las casillas del panel donde se construye el juego puede contener un recurso (imagen, sonido o animación) o bien un texto.
+
+Las casillas que forman las parejas pueden tener el mismo contenido, o bien contenidos diferentes relacionados entre ellos y que pueden ser de diferentes tipos.
+
+Cuando se construye la actividad, desde JClic autor sólo se ven la mitad de las casillas que tendrá el juego, es decir una casilla por pareja. Por lo tanto, un juego de memoria de 6 parejas tendrá 12 casillas, pero en el panel donde se construye sólo se verán 6.
+
+Se pueden crear tres tipos de juegos de memoria:
+
+:*Juego de memoria con parejas de elementos iguales.
+
+::En el panel se pone cada elemento una sola vez y al poner en marcha la actividad aparecen el doble de casillas con los elementos repetidos.
+
+
+[[/images/memo1_es.gif]]
+
+
+:*Juego de memoria con parejas formadas por dos casillas con contenido diferente.
+
+::Uno de los elementos de cada pareja se introduce en cada una de las casillas del panel y el otro, en el mismo orden, en el panel de contenido alternativo que se activa con el botón [[/images/memo0_es.gif]].
+
+
+[[/images/memo2_es.gif]]
+
+
+:* Juego de memoria con parejas formadas por fragmentos repetidos de una imagen que ocupa todo el panel y queda dividida en trozos.
+
+::Se selecciona la imagen desde el botón Imagen del panel y automáticamente queda dividido en tantas piezas como casillas tenga el panel. Al ejecutar la actividad cada trozo de la imagen aparecerá dos veces.
+
+
+[[/images/memo3_es.gif]]
+

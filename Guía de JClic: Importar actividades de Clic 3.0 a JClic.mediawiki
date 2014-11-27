@@ -1,0 +1,16 @@
+'''Importar actividades de Clic 3.0 a JClic'''
+
+JClic, además de permitir crear proyectos propios con la extensión '''.jclic.zip''', ofrece la posibilidad de importar los paquetes de actividades de Clic 3.0, que pueden tener extensiones .PAC o .PCC.
+
+Esta posibilidad es útil en caso de que se tengan actividades creadas con Clic 3.0 y se quieran adaptar a JClic.
+
+La importación de actividades se hace desde el menú '''Abrir''' de JClic autor. Hay que indicar en la ventana de '''Abrir archivo''' el tipo de archivo PAC o PCC, y buscar y seleccionar el paquete deseado, confirmando con el botón '''Abrir'''.
+
+JClic autor coloca los archivos utilizados en la mediateca y las actividades en la pestaña de actividades; desde allí se pueden cambiar como cualquier actividad creada con JClic.
+
+En la pestaña '''Actividades''', éstas aparecen con el nombre y una extensión (ASS, PUZZ, TXA. ... ) que no tienen las actividades creadas con JClic. Esta extensión no es obligatoria, y se puede cambiar o eliminar modificando el nombre de la actividad.
+
+Una vez importados, los paquetes de actividades de Clic 3.0 se transforman automáticamente en proyectos JClic. Lo único que hay que hacer es guardar el proyecto abierto con JClic autor como archivo '''jclic.zip''', que, por otra parte, es la única opción que nos permite el programa. Hay que indicar el lugar donde se quiere guardar que, por defecto, es la misma carpeta donde se encuentra el archivo PAC o PCC. Un buen sitio para situar estos proyectos es la carpeta proyectos de JClic: '''C:\Archivos de programa\JClic\projects'''
+
+Después de hacer todos estos pasos, el antiguo paquete quedará convertido en un proyecto y se podrá visualizar desde JClic.
+

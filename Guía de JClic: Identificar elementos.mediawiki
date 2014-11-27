@@ -1,0 +1,6 @@
+'''Identificar elementos'''
+
+En la identificación de elementos, el usuario tiene que señalar con un clic de ratón determinadas palabras, letras, cifras, símbolos o signos de puntuación que en el momento de diseñar el ejercicio se hayan definido como incógnitas.
+
+La evaluación de este tipo de actividad tiene que ser siempre diferida. Al hacer clic en el botón de corrección el programa marca visualmente las letras o palabras incorrectamente señaladas y, si hace falta, informa del número de elementos que todavía no han sido encontrados.
+

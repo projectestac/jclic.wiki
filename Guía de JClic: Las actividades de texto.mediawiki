@@ -1,0 +1,33 @@
+'''Las actividades de texto'''
+
+En las '''actividades de texto''' se presenta un documento escrito en una única ventana y el usuario tiene que completar, ordenar, corregir o identificar partes (una palabra, una frase, una letra o un párrafo entero) de este texto.
+
+El usuario interactúa con el escrito, según lo que se le pide en estos tipos de actividad.
+
+Hay cuatro modelos diferentes de actividades de texto:
+
+:* Rellenar agujeros
+:* Identificar elementos
+:* Ordenar elementos
+:* Completar texto
+
+En la creación de actividades de texto, se llama '''incógnita''' a las partes del texto que se seleccionan para interactuar con ellas. Cualquier actividad de texto tiene que tener como mínimo una incógnita.
+
+El texto se escribe en la ventana de edición que aparece desde la pestaña '''Texto'''. Si el que se quiere es importar un texto de un documento, se tienen que utilizar la combinación de teclas CTROL+C en el texto original, y CTROL+V, en la ventana de JClic autor.
+
+A diferencia de las otras actividades de JClic, las actividades de texto tienen más variables a las cuales dar contenido. Hay botones que se activan según la actividad de texto escogida.
+	
+El panel Texto contiene dos pestañas desde donde se accede a todas las funciones que definen el comportamiento del texto y las incógnitas:
+
+'''Contenido:'''
+
+[[/images/text7_es.gif ]]
+
+
+'''Estilo:'''
+
+[[/images/text5_es.gif ]]
+
+
+La '''evaluación''' de las actividades de texto es una característica singular en estos tipos de actividades y se puede hacer de dos maneras diferentes: corrigiendo las respuestas del usuario a medida que las va escribiendo (evaluación inmediata) o bien esperando que acabe el ejercicio y haga clic en el botón que se muestra a la parte inferior de la ventana de juego (evaluación diferida).
+

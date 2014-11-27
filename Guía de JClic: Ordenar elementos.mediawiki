@@ -1,0 +1,8 @@
+'''Ordenar elementos'''
+
+En estos tipos de actividades, el usuario tiene que poner en orden los elementos (palabras o párrafos) que aparecen mezclados dentro del texto.
+
+Para crear este tipo de ejercicio hace falta escribir un texto y marcar determinadas palabras o párrafos como incógnitas. Al iniciarse la actividad las incógnitas se mezclan entre si. La reordenación se realiza siempre conmutando las posiciones de una pareja de elementos, de una manera similar a como se resuelven los rompecabezas en la modalidad intercambio. Evidentemente, para crear un ejercicio de este tipo hay que crear como mínimo dos incógnitas; de lo contrario, sería imposible desordenar nada.
+
+La evaluación de las actividades de ordenación está también siempre diferida.
+

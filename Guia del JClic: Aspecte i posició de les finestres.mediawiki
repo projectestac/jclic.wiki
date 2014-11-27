@@ -1,0 +1,49 @@
+Aspecte i posició de les finestres
+
+Visualment, les activitats del JClic es situen en dues finestres: 
+
+* La '''finestra principal''', que agrupa tots els elements i pot tenir diferents colors, textures o imatges de fons.
+* La '''finestra de joc''', que és la zona on es desenvolupa l'activitat. És on es mostra el contingut dels plafons, que poden ser un o dos segons el tipus d'activitat i poden estar situats a qualsevol lloc de la finestra principal.
+
+
+[[/images/Finestra1.gif]]
+
+
+Tant l'una com l'altra tenen unes característiques que es poden modificar des de la pestanya '''Finestra'''. Aquesta pestanya és igual sigui quin sigui el tipus d'activitat.
+
+
+* '''Finestra principal'''
+
+
+[[/images/Finestra2.gif]]
+
+
+: En una nova activitat les dues finestres són de color gris.
+: El programa permet canviar el gris de la finestra principal per:
+
+
+::un '''color de fons''' sòlid del qual es pot establir l'opacitat, és a dir, es pot fer que sigui més o menys transparent;
+::un '''gradient''', tot establint el color inicial i el final i les vegades que es vol que el gradient es repeteixi a la superfície que ocupi, així com la seva orientació;
+::una '''imatge''', que pot aparèixer centrada o en mosaic.
+
+
+:També es poden fer combinacions entre les diferents possibilitats, per exemple, una imatge centrada amb un color de fons diferent del gris o amb un gradient.
+
+
+* '''Finestra de joc'''
+
+
+[[/images/Finestra3.gif]]
+
+
+:La finestra de joc té més opcions de configuració que la principal.
+:Les característiques que es poden definir a la finestra de joc són:
+
+
+
+::* El '''color de fons''', bé per un color sòlid o bé per un gradient.
+::* Establir que sigui totalment '''transparent''', deixant veure per complet el que té al darrere, és a dir, la finestra principal.
+::* Si ha de tenir o no una línia de '''vora''' al voltant.
+::* La mida del '''marge''' al voltant dels objectes.
+::* La '''posició''', atès que la finestra de joc està centrada, per defecte, a la finestra principal. Aquesta posició centrada es pot canviar per una posició absoluta i determinar el lloc exacte on ha d'anar tot definint els valors de X i Y. Aquests valors es mesuren des de la cantonada superior esquerra de la finestra principal excepte en un cas especial: quan la finestra principal té una imatge que no està en mosaic. En aquest únic cas les coordenades es mesuren des de la cantonada superior esquerra de la imatge. Siguin quines siguin les mesures indicades en aquesta secció, el JClic sempre intentarà recol·locar la finestra de joc si cau fora de l'àrea de la finestra principal ni que sigui parcialment.
+

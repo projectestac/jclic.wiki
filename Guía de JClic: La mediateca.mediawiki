@@ -1,0 +1,40 @@
+'''La mediateca'''
+
+La mediateca es el almacén de recursos multimedia de un proyecto.
+
+Desde la mediateca se gestionan las imágenes y los otros recursos multimedia utilizados en el proyecto.
+
+En la ventana principal de la mediateca se muestran miniaturas de las imágenes y gifs animados, mientras que el resto de recursos aparecen representados por un icono específico para cada tipo de recurso.
+
+
+[[/images/mediateca2_es.gif]]
+
+
+Desde la mediateca se pueden añadir, borrar o visualizar los recursos multimedia del proyecto utilizando los botones de la parte superior.
+
+
+{|  border="0" cellpadding="5" cellspacing="0"
+| [[/images/P3-4.gif]] || Añade una imagen o un objeto multimedia a la mediateca. 
+|- 
+| [[/images/Mediateca3.gif]] || Muestra una visualización preliminar del recurso. 
+|- 
+| [[/images/Mediateca4.gif]] || Elimina el recurso seleccionado, siempre que no se esté utilizando en ninguna actividad. El botón de borrar no estará activo si el recurso seleccionado está siendo utilizado en alguna actividad del proyecto. 
+|- 
+| [[/images/Mediateca5.gif]] || Actualiza todos los recursos volviendo a cargar en la mediateca los archivos con las modificaciones que se les hayan podido hacer.
+|- 
+| [[/images/Mediateca7.gif]] || Extrae todos los recursos de archivo '''jclic.zip''' y los coloca en la carpeta del proyecto. De esta manera se pueden editar para realizarles cambios.
+|}
+
+
+Cuando se añaden recursos se puede optar entre ver todos los recursos o únicamente los de un determinado tipo. Esto facilita la tarea cuando se trabaja con muchos archivos.
+
+
+[[/images/mediateca8_es.gif]]
+
+
+En la parte inferior de la ventana se encuentra información sobre las propiedades de los recursos, como el tipo de archivo, el nombre, el tamaño y en qué actividad o actividades se está utilizando, así como los botones para cambiar el nombre o el archivo por otro, y para extraer y actualizar el archivo seleccionado.
+
+
+[[/images/mediateca6_es.gif]]
+<center>''Información ofrecida en la mediateca sobre uno de los archivos de la demo''</center>
+

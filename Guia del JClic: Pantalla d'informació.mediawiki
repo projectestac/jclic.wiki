@@ -1,0 +1,16 @@
+'''Pantalla d'informació'''
+
+És una sola graella que té associada una informació que tant pot ser l'entrada a un projecte com un contingut multimèdia.
+
+Serveix, en molts casos, per a mostrar una determinada informació que cal que l'usuari llegeixi, miri o escolti abans de continuar amb la resta d'activitats.
+
+És molt recomanable que els projectes JClic s'iniciïn amb una pantalla d'informació. En una sola casella hi pot constar el títol i l'autor i il·lustrar gràficament el contingut del projecte. També es pot iniciar amb una pantalla d'informació amb diferents caselles que es refereixin a diversos nivells o diferents recorreguts.
+
+Fins i tot es troben projectes que vinculen una primera pantalla d'informació, a mode de caràtula i crèdits, amb una segona de tria de seqüències d'activitats. En el disseny de la seqüència, la darrera activitat enllaça amb aquesta pantalla d'informació inicial per tal que l'usuari esculli una altra seqüència.
+
+
+[[/images/assoc22.gif]]
+
+
+Des del JClic Autor, les opcions de disseny són iguals que la resta d'activitats d'aquest mòdul.
+

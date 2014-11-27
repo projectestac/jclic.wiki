@@ -1,0 +1,125 @@
+'''Los paneles'''
+
+La última pestaña de las actividades es, excepto en las actividades de texto, la pestaña Panel. El panel es el área que contiene la actividad propiamente dicha y es aquí donde se encuentran las herramientas para crearla.
+
+A diferencia de las anteriores, esta pestaña no es igual para todas las actividades, sino que ofrece unas opciones u otras en cada una de las actividades.
+
+Las actividades de texto son un caso aparte, ya que cuando se crea una actividad de este tipo en vez de la pestaña '''Panel''' está la pestaña '''Texto'''. Todo lo que hace referencia a este tema se verá con detalle en el módulo 4.
+
+Una actividad puede tener un panel o dos, dependiendo de qué tipo sea.
+
+
+      <table align="center" border="1" bordercolor="#3366cc" cellpadding="5" cellspacing="0" width="68%">
+          <tr class="titol2" bordercolor="#CCCCCC" align="left" bgcolor="#3366cc" valign="center"> 
+            <td colspan="2"><font color="#cccccc">TIPO</font></td>
+            <td width="185"><font color="#cccccc">NÚMERO DE PANELES</font></td>
+          </tr>
+          <tr valign="top"> 
+            <td class="text" rowspan="2" valign="middle" width="68">Asociación 
+            </td>
+
+            <td class="text" valign="middle" width="67">simple</td>
+            <td class="text" width="185">2</td>
+          </tr>
+          <tr valign="top"> 
+            <td class="text" valign="middle" width="67">compleja</td>
+            <td class="text" width="185">2</td>
+          </tr>
+
+          <tr valign="top"> 
+            <td class="text" colspan="2" valign="middle">Juego de memoria</td>
+            <td class="text" width="185">1</td>
+          </tr>
+          <tr valign="top"> 
+            <td class="text" colspan="2" valign="middle">Actividad de exploración</td>
+            <td class="text" width="185">2</td>
+          </tr>
+
+          <tr valign="top"> 
+            <td class="text" colspan="2" valign="middle">Actividad de identificación</td>
+            <td class="text" width="185">1</td>
+          </tr>
+          <tr valign="top"> 
+            <td class="text" colspan="2" valign="middle">Pantalla de información</td>
+            <td class="text" width="185">1</td>
+          </tr>
+
+          <tr valign="top"> 
+            <td class="text" rowspan="3" valign="middle" width="68">puzzle </td>
+            <td class="text" valign="middle" width="67">doble</td>
+            <td class="text" width="185">1, aunque tiene dos no tiene la pestaña del panel B ya que éste sólo tiene la función 
+              de ser el sitio donde se tienen que ir colocando las piezas del puzzle. Lo que sí tiene es la pestaña de distribución.</td>
+          </tr>
+          <tr valign="top"> 
+            <td class="text" valign="middle" width="67">de intercambio</td>
+            <td class="text" width="185">1</td>
+
+          </tr>
+          <tr valign="top"> 
+            <td class="text" valign="middle" width="67">de agujero</td>
+            <td class="text" width="185">1</td>
+          </tr>
+          <tr valign="top"> 
+            <td class="text" colspan="2" valign="middle">Respuesta escrita</td>
+            <td class="text" width="185">2</td>
+
+          </tr>
+          <tr valign="top"> 
+            <td class="text" colspan="2" valign="middle">Crucigramas</td>
+            <td class="text" width="185">2</td>
+          </tr>
+          <tr valign="top"> 
+            <td class="text" colspan="2" valign="middle">Sopa de letras</td>
+            <td class="text" width="185">1, aunque tiene la opción de un segundo panel donde aparece el contenido asociado.</td> </tr></table>
+
+
+En las actividades que tienen dos paneles éstos se llaman '''A''' y '''B''', y en cada uno de los paneles se trabaja desde una pestaña que se encuentra al seleccionar la pestaña '''Panel''' de la actividad.
+
+[[/images/plafons2_es.gif |center|]]
+
+
+Siempre que una actividad tiene dos paneles o parrillas también aparece la pestaña '''Distribución''', desde la cual se establece la posición de los paneles en la ventana de juego.
+
+
+[[/images/plafons3.gif |center|]]
+
+
+En la mayoría de actividades el panel está dividido en casillas. Cada '''casilla''' es independiente de las otras, tiene su propio contenido y puede tener unas características propias de color, estilo, etc.
+
+
+[[/images/plafons4_es.gif |center|]]
+
+
+Este panel, por ejemplo, tiene 4 casillas con contenidos y estilos completamente diferentes. Se puede establecer un estilo determinado para una casilla, independientemente de las otras, desde la ventana de '''Contenido de la casilla''', que se abre haciendo clic encima suyo.
+
+
+[[/images/plafons5_es.gif |center|]]
+
+
+Los cambios hechos desde la ventana de '''Contenido de la casilla''' afectan sólo a la casilla en que se está trabajando, y no al resto del panel.
+
+Los paneles tienen herramientas comunes independientemente del tipo de actividad que se trate. 
+
+
+[[/images/plafons1_es.gif |center|]]
+
+
+Estas herramientas son:
+
+{| border="0" cellpadding="5" cellspacing="0"
+ 
+| [[/images/plafons6_es.gif |center|]] || La lista desplegable para seleccionar el tipo de generador de formas.
+|- 
+| [[/images/plafons8.gif |center|]] || Los botones para determinar el número de filas y número de columnas en que se distribuyen las casillas.
+|- 
+| [[/images/plafons7.gif |center|]] || Los botones para determinar los tamaños (anchura y altura en píxeles) de las casillas.
+|- 
+| [[/images/plafons11_es.gif |center|]] || El botón de imagen, que permite poner una imagen de fondo que llenará toda el área del panel. En este caso prevalecen siempre las dimensiones de la imagen, y se ignoran los valores indicados en las casillas de tamaños.
+|- 
+| [[/images/plafons9_es.gif |center|]] || La opción activada indica que las casillas del panel están rodeadas por un borde.
+|- 
+| [[/images/plafons10_es.gif |center|]] || Botón de Estilo, que permite determinar el tipo, color y tamaño de la letra, color y tamaño del borde, color de fondo...
+Todas las características que se determinen desde este botón afectarán a todas las casillas del panel.
+Si se quiere que alguna casilla tenga un estilo diferente se tiene que establecer desde la ventana que se abre haciendo clic encima suyo.
+|}
+

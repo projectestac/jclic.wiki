@@ -1,0 +1,20 @@
+'''Actividad de identificación'''
+
+En la actividad de identificación sólo se presenta un conjunto de información. Para resolver esta actividad se tienen que apretar las casillas que cumplen la condición que se especifica en el mensaje. La información de las casillas y los mensajes pueden ser de texto, sonoras, gráficas, musicales y de animación, o una combinación de diferentes tipos.
+
+El acierto de la respuesta se verifica con la desaparición del contenido de la casilla o bien con la aparición de un contenido alternativo:
+
+
+[[/images/assoc11_es.gif]]
+
+
+Al editar una actividad de identificación, para poder señalar las casillas que reúnen la condición deseada se utiliza la apretada de estas parrillas en la pestaña '''Relaciones''' del '''Panel''':
+
+
+[[/images/assoc12_es.gif]]
+
+
+Puede haber tantas casillas marcadas como se quiera. Evidentemente, tiene que haber como mínimo una casilla que cumpla la condición, ya que de lo contrario resulta imposible resolver la actividad.
+	
+El uso de la pestaña '''Panel''' es el mismo que con las asociaciones simples y complejas.
+

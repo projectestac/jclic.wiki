@@ -1,0 +1,30 @@
+Creación de actividades: JClic autor
+
+JClic autor es el programa de JClic que permite crear nuevas actividades de una manera sencilla, visual e intuitiva.
+
+En el área de trabajo de JClic autor se encuentra la barra de menús y las 4 pestañas en que se organizan las diferentes herramientas del programa.
+
+
+[[/images/author1_es.gif]]
+
+
+Estas pestañas son:
+
+* '''Proyecto''': desde aquí se introducen y/o modifican los datos generales del proyecto. Es la que aparece en pantalla cuando se abre el programa.
+* '''Mediateca''': desde la mediateca se gestionan las imágenes y los otros recursos multimedia utilizados en el proyecto. Hay que activar la pestaña '''Mediateca''' para añadir, borrar o visualizar los recursos multimedia del proyecto y sus propiedades.
+* '''Actividades''': desde aquí se crean y/o modifican las actividades del proyecto. Esta pestaña contiene cuatro apartados (pestañas), tres de los cuales son iguales para todos los tipos de actividades (Opciones, Ventana y Mensajes) y uno que varía en función del tipo de actividad que se esté creando o modificando, la pestaña '''Panel'''.
+
+
+[[/images/author2_es.gif]]
+
+
+* '''Secuencias''': en la última pestaña de JClic autor hay las herramientas para crear y modificar secuencias de actividades. Desde aquí se determina el orden en que se presentarán las actividades y como se han de comportar los botones de estas actividades.
+
+
+Desde la '''barra de menús''' de JClic autor se accede a opciones de abrir y guardar archivos, funciones de edición y acceso a las diversas pestañas.
+
+Desde el '''Menú Herramientas''' se accede a las opciones de configuración del programa y a las utilidades que permiten crear páginas web e instaladores de proyectos.
+
+
+[[/images/author2_es.gif]]
+

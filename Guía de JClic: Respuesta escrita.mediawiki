@@ -1,0 +1,25 @@
+'''Respuesta escrita'''
+
+Este tipo de actividad presenta un aspecto visual parecido a las de la modalidad de exploración: muestran todo el contenido del panel A y sólo una casilla del panel B, donde el usuario tendrá que escribir el texto que considere oportuno para la casilla de A que se encuentre seleccionada en cada momento.
+
+Tiene que haber como mínimo una respuesta para cada una de las casillas de A, y las respuestas correctas se tienen que escribir en una casilla de texto que se asigna en la parrilla B. Las respuestas de este archivo se tienen que escribir en el mismo orden que se haya seguido para las preguntas de A, igual que en las actividades de exploración:
+
+
+[[/images/assoc10.gif]]
+
+
+El programa no llega a mostrar el contenido del panel B en ningún momento: sólo lo utiliza para comprobar que las respuestas dadas por el usuario sean correctas.
+
+Si una casilla admite más de una respuesta correcta hay que indicarlo separando todas las posibilidades por una barra vertical dentro de la misma línea de texto. Por ejemplo, la línea de texto:
+
+<table align="center" border="0" cellpadding="5" cellspacing="0">
+<tr bgcolor="#dcea99">
+<td>Bici|Bicicleta|Velo</td>
+</tr>
+</table>
+
+
+... hará que el programa dé por buena cualquiera de las tres respuestas. La barra vertical se obtiene con la combinación de teclas ''AltGr + 1''.
+
+Para evaluar las respuestas el programa no tiene en cuenta si se han escrito en mayúsculas o en minúsculas. Los acentos y los signos de puntuación sí hace falta escribirlos correctamente.
+

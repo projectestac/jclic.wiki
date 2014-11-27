@@ -1,0 +1,31 @@
+'''Les sopes de lletres'''
+
+L'objectiu de les sopes de lletres és trobar paraules amagades en una graella plena de caràcters. Per indicar al programa que s'ha localitzat una paraula cal fer clic damunt la primera lletra, portar el cursor del ratolí fins a l'última lletra i fer-hi un segon clic. Si la paraula és correcta quedarà marcada d'un altre color (l'invers).
+Les paraules es poden amagar en qualsevol direcció: horitzontal, vertical o diagonal, del dret o a l'inrevés.
+
+La sopa de lletres del JClic pot ser simple o amb contingut associat. En aquesta segona modalitat va apareixent el contingut d'una segona finestra a mesura que es van trobant les paraules dins la sopa. El contingut d'aquesta finestra alternativa pot ser un text, una imatge, un so o una animació.
+
+La sopa de lletres es crea al '''Plafó A''', on es col·loquen les paraules que s'han de trobar. El JClic no combina aleatòriament les posicions de les paraules, sinó que parteix de la distribució que se li indiqui i omple amb caràcters, seleccionats a l'atzar en cada jugada, les caselles que hagin quedat buides. 
+
+
+[[/images/sopa1.gif]]
+
+
+Si es vol crear una '''sopa de lletres amb contingut associat''' cal marcar la casella '''Emprar el plafó B''' per disposar de dos plafons: el '''Plafó A''', que correspon a la sopa de lletres, i el '''Plafó B''' on es defineixen els continguts que hi han d'aparèixer (imatges, sons, animacions...)
+
+
+[[/images/sopa2.gif]]
+
+
+Tal i com s'ha fet en les activitats de puzles, es pot determinar la '''distribució dels plafons''' i el '''nombre i mida de les caselles'''.
+
+A més d'escriure les paraules a la sopa de lletres cal introduir el llistat de paraules amagades a la casella que hi ha a la dreta. A les pràctiques es veurà amb detall com es fa.
+
+
+[[/images/sopa3.gif]]
+
+
+És molt important escriure correctament la llista de paraules amagades, ja que el JClic no pot deduir quines expressions són correctes i quines no.
+
+Si l'activitat utilitza el plafó B (on s'indica el contingut amagat que ha d'aparèixer) cal que les paraules s'escriguin en el mateix ordre en què s'hauran de mostrar les seves caselles.
+

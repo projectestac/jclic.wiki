@@ -1,0 +1,70 @@
+[[Guía de JClic: Presentación]]
+
+[[Guía de JClic: Instalación del programa]]
+
+[[Guía de JClic: Actividades de demostración y novedades de JClic]]
+
+[[Guía de JClic: Tipos de actividades]]
+
+[[Guía de JClic: JClic]]
+
+[[Guía de JClic: JClic autor]]
+
+:[[Guía de JClic: Creación de un nuevo proyecto]]
+
+:[[Guía de JClic: La mediateca]]
+
+:[[Guía de JClic: Creación de actividades]]
+
+:::[[Guía de JClic: Opciones de la actividad]]
+
+:::[[Guía de JClic: Aspecto y posición de las ventanas]]
+
+:::[[Guía de JClic: Los mensajes]]
+
+:::[[Guía de JClic: Los paneles]]
+
+:::[[Guía de JClic: Puzzles]]
+
+:::[[Guía de JClic: Generador de formas]]
+
+:::[[Guía de JClic: Juego de memoria]]
+
+:::[[Guía de JClic: Sopas de letras]]
+
+:::[[Guía de JClic: Asociaciones simples y complejas]]
+
+:::[[Guía de JClic: Actividad de exploración]]
+
+:::[[Guía de JClic: Actividad de identificación]]
+
+:::[[Guía de JClic: Pantalla de información]]
+
+:::[[Guía de JClic: Generación automática de contenidos]]
+
+:::[[Guía de JClic: Las actividades de texto]]
+
+:::::[[Guía de JClic: Rellenar agujeros]]
+
+:::::[[Guía de JClic: Identificar elementos]]
+
+:::::[[Guía de JClic: Ordenar elementos]]
+
+:::::[[Guía de JClic: Completar texto]]
+
+:::[[Guía de JClic: Respuesta escrita]]
+
+:::[[Guía de JClic: Crucigramas]]
+
+:[[Guía de JClic: Las secuencias de actividades]]
+
+:[[Guía de JClic: El servidor de informes]]
+
+:[[Guía de JClic: Applet JClic]]
+
+:[[Guía de JClic: Instaladores de proyectos JClic]]
+
+:[[Guía de JClic: Importar actividades de Clic 3.0 a JClic]]
+
+:[[Guía de JClic: La zonaClic]]
+

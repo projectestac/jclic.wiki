@@ -1,0 +1,18 @@
+'''Activitat d'exploració'''
+
+És un tipus d'activitat on es mostra una informació inicial. En fer clic damunt de les caselles d'un plafó, es mostra la informació que cadascuna d'aquestes caselles té associada. Aquesta informació pot repetir-se en diferents caselles.
+
+L'activitat d'exploració no té fi. És l'usuari qui decideix quan vol passar d'activitat, prement abans, tantes vegades com vulgui, a les caselles que mostren la informació.
+
+El contingut de la informació inicial i la informació associada pot ser textual, gràfic, sonor, musical i d'animació, o una combinació de diversos tipus.  	
+
+Per crear una activitat d'exploració cal que s'introdueixi al JClic Autor el contingut de les caselles del plafó A (del qual es visualitza tota la graella) i el contingut del Plafó B (del qual només es veurà al JClic una sola casella amb la informació o contingut associat).
+
+Els aparellaments entre les caselles del Plafó A i el Plafó B es defineixen des de la pestanya '''Relacions''' del JClic Autor. Per defecte, el programa relaciona els continguts d'aquesta manera:
+
+
+[[/images/assoc10.gif]]
+
+
+Es pot variar tant el número de caselles dels plafons, com la distribució i les relacions.
+

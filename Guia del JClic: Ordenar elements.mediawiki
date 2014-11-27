@@ -1,0 +1,8 @@
+'''Ordenar elements'''
+
+En aquests tipus d'activitats, l'usuari ha de posar en ordre els elements (paraules o paràgrafs) que apareixen barrejats dins del text.
+
+Per crear aquest tipus d'exercici cal escriure un text i marcar determinades paraules o paràgrafs com a incògnites. En iniciar-se l'activitat les incògnites es barregen entre si. La reordenació es realitza sempre commutant les posicions d'una parella d'elements, d'una manera similar a com es resolen els trencaclosques en la modalitat intercanvi. Evidentment, per crear un exercici d'aquest tipus cal crear com a mínim dues incògnites; altrament, seria impossible desordenar res.
+
+L'avaluació de les activitats d'ordenació és també sempre diferida.
+

@@ -1,0 +1,20 @@
+'''Actividad de exploración'''
+
+Es un tipo de actividad donde se muestra una información inicial. Al hacer clic encima de las casillas de un panel, se muestra la información que cada una de estas casillas tiene asociada. Esta información puede repetirse en diferentes casillas.
+
+La actividad de exploración no tiene fin. Es el usuario quien decide cuándo quiere pasar de actividad, apretando antes, tantas veces como quiera, en las casillas que muestran la información.
+
+El contenido de la información inicial y la información asociada puede ser textual, gráfico, sonoro, musical y de animación, o una combinación de diversos tipos.
+	
+	
+
+Para crear una actividad de exploración hace falta que se introduzca en JClic autor el contenido de las casillas del panel A (del cual se visualiza toda la parrilla) y el contenido del Panel B (del cual sólo se verá en JClic una sola casilla con la información o contenido asociado).
+
+Los emparejamientos entre las casillas del Panel A y el Panel B se definen desde la pestaña Relaciones de JClic autor. Por defecto, el programa relaciona los contenidos de esta manera:
+
+
+[[/images/assoc10.gif]]
+
+
+Se puede variar tanto el número de casillas de los paneles, como la distribución y las relaciones.
+
