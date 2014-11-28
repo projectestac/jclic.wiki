@@ -5,7 +5,7 @@ El '''JClic Autor''' és el programa de JClic que permet crear noves activitats 
 
 A l'àrea de treball del JClic Autor es troben la barra de menús i les 4 pestanyes en què s'organitzen les diferents eines del programa.
 
-[[/images/Author1.gif|center| ]]
+[[/images/author1.gif|center| ]]
 
 
 Aquestes pestanyes són:
@@ -15,7 +15,7 @@ Aquestes pestanyes són:
 * '''Activitats:''' des d'aquí es creen i/o modifiquen les activitats del projecte. Aquesta pestanya conté quatre apartats (pestanyes), tres dels quals són iguals per a tots els tipus d'activitats (Opcions, Finestra i Missatges) i un que varia en funció del tipus d'activitat que s'estigui creant o modificant, la pestanya Plafó.
 
 
-[[/images/Author2.gif|center| ]]
+[[/images/author2.gif|center| ]]
 
 
 * '''Seqüències:''' a la darrera pestanya del JClic Autor hi ha les eines per crear i modificar seqüències d'activitats. Des d'aquí es determina l'ordre en què es presentaran les activitats i com s'han de comportar els botons d'aquestes activitats.
@@ -26,5 +26,5 @@ Des de la '''barra de menús''' del JClic Autor s'accedeix a opcions d'obrir i d
 Des del '''Menú Eines''' s’accedeix a les opcions de configuració del programa i a les utilitats que permeten crear pàgines web i instal·ladors dels projectes. 
 
 
-[[/images/Author3.gif|center| ]]
+[[/images/author3.gif|center| ]]
 

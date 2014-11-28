@@ -5,7 +5,7 @@ El programa principal de JClic permet veure i executar les activitats des del di
 Utilitza un format homogeni per presentar les activitats on es diferencien diverses zones:
 
 
-[[/images/Player1.jpg|center| ]]
+[[/images/player1.jpg|center| ]]
 
 
 * La finestra principal agrupa tots els elements. Pot tenir diferents colors, textures o imatges de fons.
@@ -14,12 +14,12 @@ Utilitza un format homogeni per presentar les activitats on es diferencien diver
 * Els botons permeten accedir a diverses funcions: passar a l'activitat anterior o a la següent, tornar a fer l'activitat, demanar ajuda per solucionar l'activitat, accedir a informació addicional o veure els informes d'usuari. Els botons poden tenir diferent aspecte i estar situats en un lloc diferent en funció de la pell que estigui utilitzant el JClic.
 
 
-[[/images/Player2.gif|center| ]]
+[[/images/player2.gif|center| ]]
 
 * Els comptadors indiquen el nombre d' encerts, intents i temps. Apareixen sempre a la dreta de la caixa de missatges.
 
 
-[[/images/Player3.gif|center| ]]
+[[/images/player3.gif|center| ]]
 
 
 En el moment de crear les activitats es pot decidir que alguns dels comptadors i/o dels botons no estiguin actius.
@@ -28,7 +28,7 @@ En el moment de crear les activitats es pot decidir que alguns dels comptadors i
 
 {| | border="0" cellspacing="20" cellpadding="0" class="wikitable" style="margin: 1em auto 1em auto" 
 
-| [[/images/Player4.gif|center| ]] || [[/images/Player5.gif|center| ]]
+| [[/images/player4.gif|center| ]] || [[/images/player5.gif|center| ]]
 |- 
 | amb so || sense so 
 |}
@@ -39,36 +39,36 @@ En el moment de crear les activitats es pot decidir que alguns dels comptadors i
 * La barra de menús, sempre a la part superior de la finestra principal (com en totes les aplicacions Windows), permet accedir a les diferents funcions per utilitzar les activitats i per configurar el programa.
 
 
-[[/images/Player6.gif|center| ]]
+[[/images/player6.gif|center| ]]
 
 
 Les opcions més importants de la barra de menús són:
 
 
 {| border="1" cellpadding="5" cellspacing="0" class="wikitable" style="margin: 1em auto 1em auto" 
-| [[/images/Player7.gif|center| ]] || '''Fitxers:''' Des d'on es poden obrir fitxers que es troben a l'ordinador on s'està treballant, o bé a Internet, i tancar el programa 
+| [[/images/player7.gif|center| ]] || '''Fitxers:''' Des d'on es poden obrir fitxers que es troben a l'ordinador on s'està treballant, o bé a Internet, i tancar el programa 
 |- 
-| [[/images/Player8.gif|center| ]] || '''Activitat:''' Les fletxes verdes Següent i Anterior permeten moure's per les activitats (equivalen als botons de pas d'activitat), de la mateixa manera que l'opció Reinicia equival al botó per tornar a fer l'activitat.
+| [[/images/player8.gif|center| ]] || '''Activitat:''' Les fletxes verdes Següent i Anterior permeten moure's per les activitats (equivalen als botons de pas d'activitat), de la mateixa manera que l'opció Reinicia equival al botó per tornar a fer l'activitat.
 La fletxa Torna porta al darrer menú pel qual haguem passat.
 Des d'aquí es pot accedir també a la informació i l'ajuda de l'activitat (en el cas que en tinguin) i als informes d'usuari (de nou es troben menús equivalents als botons)
 Des de Sons es pot activar o desactivar el so de l'activitat. 
 |- 
-| [[/images/Player9.gif|center| ]] || '''Eines:''' El menú de Configuració conté 5 pestanyes des de les quals es poden configurar alguns aspectes del programa. 
+| [[/images/player9.gif|center| ]] || '''Eines:''' El menú de Configuració conté 5 pestanyes des de les quals es poden configurar alguns aspectes del programa. 
 
-[[/images/Player10.gif|center|]] 
+[[/images/player10.gif|center|]] 
 
 
 '''Des de Seguretat''' 
 
 
-[[/images/Player11.gif|center|]] 
+[[/images/player11.gif|center|]] 
 
 
 es pot posar una contrasenya per protegir la configuració establerta i les biblioteques de projectes que s'hagin creat.
 Des de '''General''' es pot triar l'aspecte, la pell i l'idioma de JClic.
 
 
-[[/images/Player12.gif|center|]] 
+[[/images/player12.gif|center|]] 
 
 
 L'aspecte fa referència a l'interfície d'usuari i triar-ne un o altre fa que canviï l'aspecte dels menús i botons del programa.
@@ -80,7 +80,7 @@ El canvi d'idioma afecta els menús i botons del programa, no de l'activitat
 Des de la pestanya '''Multimèdia''' es pot configurar el sistema multimèdia i activar o desactivar els sons d'events.
 
 
-[[/images/Player13.gif|center|]] 
+[[/images/player13.gif|center|]] 
 
 
 Per últim, des de la pestanya '''Biblioteques''' es poden crear, esborrar o editar biblioteques de projectes.
@@ -90,16 +90,16 @@ Les '''biblioteques''' són els magatzems on es guarden els projectes. Dins d'un
 Des del Menú '''Eines | Biblioteques''' s’accedeix al diàleg de selecció de la biblioteca de projectes.
 
 
-[[/images/Player14.gif|center|]] 
+[[/images/player14.gif|center|]] 
 
 
 Amb el botó '''Edita''' de la finestra de '''Selecció de la biblioteca de projectes''' s'accedeix a una finestra des d'on es poden gestionar les biblioteques tot creant, esborrant o modificant carpetes i icones.
 
 
-[[/images/Player16.gif|center|]] 
+[[/images/player16.gif|center|]] 
 
 |- 
-| [[/images/Player15.gif|center|]]  || '''Ajuda:''' Proporciona información sobre el sistema, el proyecto y la actividad que se está ejecutando, así como los informes de los resultados de las actividades realizadas. 
+| [[/images/player15.gif|center|]]  || '''Ajuda:''' Proporciona información sobre el sistema, el proyecto y la actividad que se está ejecutando, así como los informes de los resultados de las actividades realizadas. 
 |- 
 
 |}

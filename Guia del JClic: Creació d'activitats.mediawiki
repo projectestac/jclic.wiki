@@ -2,7 +2,7 @@
 
 Un cop creat el projecte i col·locats a la mediateca els arxius necessaris, es pot passar a crear l'activitat des de la tercera pestanya del JClic Autor, la d'Activitats.
 
-[[/images/Opcions8.gif]]
+[[/images/opcions8.gif]]
 
 A la part esquerra de la finestra del JClic Autor hi ha una columna on es pot veure el llistat de totes les activitats del projecte. És aquí on se selecciona l'activitat que es vol modificar un cop està creada.
 
@@ -12,12 +12,12 @@ Aquesta pestanya conté una sèrie de botons i quatre apartats (pestanyes) més 
 
 <table border="0" cellpadding="10" cellspacing="0">
 <tr>
-<td>[[/images/Pr12.gif]]</td>
+<td>[[/images/pr12.gif]]</td>
 <td>Afegeix una nova activitat al projecte.</td>
 </tr>
 
 <tr>
-<td>[[/images/Pr22.gif]]</td>
+<td>[[/images/pr22.gif]]</td>
 <td>Prova el funcionament de l'activitat seleccionada obrint una finestra similar a la del JClic. Aquesta finestra s'ha de tancar per poder continuar treballant amb el JClic Autor.
 </td>
 </tr>

@@ -7,7 +7,7 @@ Els mots encreuats s'han de dissenyar abans d'introduir les entrades, encara que
 Quan s'edita una activitat de mots encreuats, el JClic Autor mostra a la pestanya '''Plafó''' el següent entorn de treball:
 
 
-[[/images/Text6.gif]]
+[[/images/text6.gif]]
 
 
 El '''Plafó A''' és on es confegeix l'activitat. A cada casella s'insereix la lletra convenient per formar la definició. Els separadors de definicions es deixen sense resoldre. Si els mots encreuats no tenen una figura regular (per exemple, un rectangle), es pot fer que els separadors siguin transparents, malgrat que en fer l'edició sí que s'ha de fer a sobre d'aquesta figura.

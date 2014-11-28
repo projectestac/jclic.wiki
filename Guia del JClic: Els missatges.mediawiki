@@ -11,7 +11,7 @@ Aquests missatges poden contenir text, imatges, so, animacions, o bé una combin
 Des de la pestanya '''Missatges''' de l'activitat, que és igual per a tots els tipus d'activitats, s'estableix quins missatges han d'aparèixer i quin contingut han de tenir.
 
 
-[[/images/Missatges01.gif]]
+[[/images/missatges01.gif]]
 
 
 Per editar un missatge primer s'ha d'activar marcant quins missatges ha de contenir l'activitat.
@@ -19,7 +19,7 @@ Per editar un missatge primer s'ha d'activar marcant quins missatges ha de conte
 Un cop activats, l'espai de cada un dels missatges es comporta com una casella i clicant damunt seu s'obre la finestra de '''Contingut de la casella''', des d'on s'estableix el contingut corresponent. 
 
 
-[[/images/Missatges02.gif]]
+[[/images/missatges02.gif]]
 
 
 Aquesta finestra és la que apareix quan es clica a sobre de qualsevol casella, tant dels missatges com dels plafons, i conté les eines per introduir text i determinar el seu estil (tipus de lletra, color, mida, ombra,...), triar una imatge, establir un color o gradient de fons o determinar-ne un contingut actiu.

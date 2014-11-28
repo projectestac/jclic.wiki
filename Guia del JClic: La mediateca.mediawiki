@@ -6,35 +6,35 @@ Des de la mediateca es gestionen les imatges i altres recursos que poden ser emp
 
 A la finestra principal de la mediateca es mostren miniatures de les imatges i els gifs animats. Els altres materials es representen mitjançant una icona específica del seu tipus de recurs.
 
-[[/images/Mediateca2.gif]]
+[[/images/mediateca2.gif]]
 
 
 Des de la mediateca es poden afegir, esborrar o visualitzar els recursos multimèdia del projecte utilitzant els botons de la part superior.
 
 
 {|  border="0" cellpadding="5" cellspacing="0"
-| [[/images/P3-4.gif]] || Afegeix una imatge o un objecte multimèdia a la mediateca. 
+| [[/images/p3-4.gif]] || Afegeix una imatge o un objecte multimèdia a la mediateca. 
 |- 
-| [[/images/Mediateca3.gif]] || Mostra una visualització preliminar del recurs. 
+| [[/images/mediateca3.gif]] || Mostra una visualització preliminar del recurs. 
 |- 
-| [[/images/Mediateca4.gif]] || Elimina el recurs seleccionat només quan no s'està emprant en cap activitat. Si el recurs seleccionat es necessita per a una activitat del projecte, la icona d'esborrar no estarà activa. 
+| [[/images/mediateca4.gif]] || Elimina el recurs seleccionat només quan no s'està emprant en cap activitat. Si el recurs seleccionat es necessita per a una activitat del projecte, la icona d'esborrar no estarà activa. 
 |- 
-| [[/images/Mediateca5.gif]] || Actualitza tots els recursos tornant a carregar a la mediateca els fitxers amb les modificacions que s'hi hagin pogut fer.
+| [[/images/mediateca5.gif]] || Actualitza tots els recursos tornant a carregar a la mediateca els fitxers amb les modificacions que s'hi hagin pogut fer.
 |- 
-| [[/images/Mediateca7.gif]] || Extreu tots els recursos de fitxer JCLIC.ZIP i els col·loca a la carpeta del projecte. D'aquesta manera es poden editar per fer-hi els canvis necessaris.
+| [[/images/mediateca7.gif]] || Extreu tots els recursos de fitxer JCLIC.ZIP i els col·loca a la carpeta del projecte. D'aquesta manera es poden editar per fer-hi els canvis necessaris.
 |}
 
 
 Quan s'afegeixen recursos es pot optar per veure'ls tots o únicament els d'un determinat tipus. Això facilita la tasca quan es treballa amb molts fitxers.
 
 
-[[/images/Mediateca8.gif]]
+[[/images/mediateca8.gif]]
 
 
 A la part inferior de la finestra es troba informació sobre les propietats dels recursos, com el tipus de fitxer, el nom, la mida i en quina activitat o activitats s'està utilitzant, així com els botons per canviar el nom o el fitxer per un altre i per extreure i actualitzar el fitxer seleccionat.
 
 
-[[/images/Mediateca6.gif]]
+[[/images/mediateca6.gif]]
 
 <center>''Informació que dóna la mediateca sobre un dels fitxers de la demo'' </center>
 

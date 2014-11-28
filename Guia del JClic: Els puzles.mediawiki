@@ -7,19 +7,19 @@ Hi ha tres modalitats diferents de puzles: puzle doble, d'intercanvi i de forat.
 * El '''puzle dobl'''e presenta en pantalla dues graelles, una en què es mostra desordenada la informació que cal ordenar i una altra de buida on es traslladarà ordenat el contingut de la primera. No importa en quin ordre es col·loquin les peces, sempre que al final la informació estigui ben construïda. Per moure les peces dels trencaclosques cal fer un clic amb el ratolí per seleccionar-les i arrossegar-les al lloc corresponent.
 
 
-[[/images/Trenc7.gif]]
+[[/images/trenc7.gif]]
 
 
 * Al '''puzle d'intercanvi''' també hi ha tota la informació desordenada. La diferència està en que només hi ha una graella i per reconstruir el contingut s'han d'anar canviant les peces de lloc fins que les caselles estiguin ordenades. Igual que al trencaclosques doble, per moure les peces cal fer un clic amb el ratolí per seleccionar-les i arrossegar-les al lloc corresponent.
 
 
-[[/images/Trenc8.gif]]
+[[/images/trenc8.gif]]
 
 
 * El '''puzle de forat''' consta d'una sola graella amb les peces desordenades i una casella buida. El contingut d'aquesta casella, que és una de les peces triada pel programa aleatòriament, apareix a la dreta. Aquesta casella és la darrera peça que es col·locarà sola en el trencaclosques quan s'hagi resolt. Els desplaçaments de les peces és restringit, només es poden moure les peces contigües a la casella buida i això fa que aquesta modalitat resulti la més complicada de totes, especialment si el contingut no és gràfic o si té un elevat nombre de peces. Per moure les peces només cal fer clic amb el ratolí sobre la peça que es vol canviar de lloc i aquesta, sempre que estigui al costat de la casella buida, es desplaçarà al lloc lliure.
 
 
-[[/images/Trenc9.gif]]
+[[/images/trenc9.gif]]
 
 
 '''Creació dels puzles'''
@@ -27,14 +27,14 @@ Hi ha tres modalitats diferents de puzles: puzle doble, d'intercanvi i de forat.
 En el moment de crear un puzle cal triar de quin tipus es vol fer: puzle doble, puzle d'intercanvi o puzle de forat
 
 
-[[/images/Trenc10.gif]]
+[[/images/trenc10.gif]]
 
 
 Més endavant es pot canviar el tipus, si convé, des de la pestanya '''Opcions''' de l'activitat.
 Sigui quin sigui el tipus de puzle triat, les opcions del '''Plafó''' seran les mateixes.
 
 
-[[/images/Trenc12.gif]]
+[[/images/trenc12.gif]]
 
 
 El contingut del puzle pot ser gràfic o textual; també es poden combinar els dos. El '''contingut gràfi'''c es tria des del botó Imatge i el '''contingut textual''' s'introdueix directament des de cada casella.
@@ -43,19 +43,19 @@ La '''distribució''' dels plafons només pot variar en la modalitat doble, ja q
 
 Hi ha 4 opcions de distribució dels plafons en els puzles dobles. El plafó '''A''' correspon sempre a les peces que s'han de col·locar, i el plafó '''B''' a la solució. Des del JClic Autor, però, encara que es canviï l'opció, sempre es veu només un plafó i per veure l'efecte de les diferents distribucions cal obrir l'activitat a la finestra de proves.
 
-[[/images/Trenc13.gif]]
+[[/images/trenc13.gif]]
 
 
-[[/images/Trenc14.gif]]
+[[/images/trenc14.gif]]
 
 
-[[/images/Trenc15.gif]]
+[[/images/trenc15.gif]]
 
 
 <table align="center" width="500" border="0" cellspacing="0">
 <tr bgcolor="#dcea99">
-<td>[[/images/Trenc16.gif]]</td>
-<td>[[/images/Trenc17.gif]]</td>
+<td>[[/images/trenc16.gif]]</td>
+<td>[[/images/trenc17.gif]]</td>
 </tr>
 </table>
 
@@ -71,7 +71,7 @@ Quan es crea un puzle també es pot determinar:
 En dissenyar un puzle amb una imatge i amb les peces de forma rectangular (que és la més adequada per puzles d'intercanvi o de forat), s'ha de tenir en compte que poden aparèixer zones de fons amb un únic color. S'ha de procurar que en la divisió de files i columnes que s'indiqui no faci aparèixer mai dues caselles que tinguin exactament el mateix contingut, ja que podria ser que visualment semblés que el puzle està resolt tot i que el programa detecti que encara hi ha peces fora de lloc. Aquí hi ha un exemple:
 
 
-[[/images/Trenc0.gif]]
+[[/images/trenc0.gif]]
 
 
 En aquest puzle les quatre caselles dels extrems tenen exactament el mateix contingut: el color de fons. Si no es modifica la imatge o es canvia el nombre de files i columnes resultarà molt difícil que el programa doni per bona la resolució del puzle, ja que aquestes peces poden estar intercanviades entre si sense que visualment es noti cap diferència.

@@ -9,7 +9,7 @@ Per utilitzar les miniaplicacions cal instal·lar una versió actualitzada del m
 El motor Java 1.3.1 només funciona correctament en ordinadors que compleixin els següents requisits mínims:
 
 
-[[/images/Requeriments.gif|center| | Requisits mínims]]
+[[/images/requeriments.gif|center| | Requisits mínims]]
 
 
 Si s'instal·la en ordinadors amb prestacions inferiors, el rendiment de les aplicacions serà molt deficient.

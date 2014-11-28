@@ -9,41 +9,41 @@ Aquestes característiques són:
 *'''Descripció:''' Informa del tipus i el nom de l'activitat i permet fer canvis si es desitja. Conté també una casella on podem escriure una descripció de l'activitat.
 
 
-[[/images/Opcions1.gif]]
+[[/images/opcions1.gif]]
 
 
 *'''Informes:''' Permet decidir si es vol o no que els resultats de l'activitat s'incloguin als informes d'usuari. Convé deixar aquesta casella desmarcada en aquelles activitats que siguin només informatives o que tinguin algun tipus de contingut irrellevant de cara a l'avaluació global del projecte.
 
 
-[[/images/Opcions2.gif]]
+[[/images/opcions2.gif]]
 
 
 *'''Interfície d'usuari:''' Des d'aquí es pot definir la pell per a l'activitat en concret que s'està treballant. Aquesta pell preval per sobre de la del projecte, si en té alguna de definida. També es troba aquí el botó que permet assignar sons d'event diferents als definits per al projecte.
 
 
-[[/images/Opcions3.gif]]
+[[/images/opcions3.gif]]
 
 
 *'''Generador de contingut:''' Les activitats poden emprar generadors automàtics de contingut, que són programes auxiliars encarregats de definir el contingut que l'activitat acabarà mostrant a l'alumne. En el moment de redactar aquest document hi havia un únic generador de contingut disponible. S'anomena Arith i s'encarrega de subministrar a l'activitat operacions de càlcul mental que es generen a l'atzar a partir dels criteris fixats en el moment de dissenyar l'activitat. 
 
 
-[[/images/Opcions4.gif]]
+[[/images/opcions4.gif]]
 
 
 *'''Comptadors:''' Un altre aspecte de l'activitat que es pot determinar des de les opcions és el de mostrar o amagar els comptadors de temps, intents o encerts. També es pot establir un temps màxim per resoldre l'activitat i un nombre màxim d'intents permesos.
 
 
-[[/images/Opcions5.gif]]
+[[/images/opcions5.gif]]
 
 
 *Botons: Els botons d'ajuda i informació es poden mostrar o amagar a les activitats. Des d'aquest apartat s'estableix quin serà el contingut de l'ajuda, i el tipus d'informació es mostrarà en invocar-la.
 
 
-[[/images/Opcions6.gif]]
+[[/images/opcions6.gif]]
 
 
 *'''Barrejar:''' Per últim, es pot determinar el nombre de vegades que es barrejaran les peces. Aquest valor només el fan servir les activitats que barregen informació.
 
 
-[[/images/Opcions7.gif]]
+[[/images/opcions7.gif]]
 

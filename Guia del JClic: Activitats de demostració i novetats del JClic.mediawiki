@@ -4,11 +4,11 @@ La millor manera de començar a conèixer el JClic és examinar les activitats d
 
 Des del JClic s'inicien les activitats d'exemple amb el botó que conté la icona de la Demo.
 
-[[/images/Boto_demo.jpg | Botó demo]]
+[[/images/boto_demo.jpg | Botó demo]]
 
 A la pantalla inicial es pot triar entre fer un recorregut pels diferents tipus d'activitats que permet el JClic, o fer un repàs a les novetats que presenta el JClic respecte al Clic 3.0 (versió anterior del programa ).
 
-[[/images/Demo2.gif | Demo]]
+[[/images/demo2.gif | Demo]]
 
 La primera opció presenta exemples dels diferents tipus d'activitats. Permet donar un cop d'ull i entendre les diferents modalitats d'activitats que es poden fer amb el programa. Aquest curs vol aprofundir en la creació de cadascun dels tipus d'activitat.
  

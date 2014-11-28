@@ -15,15 +15,15 @@ Es poden crear tres tipus de jocs de memòria:
 ::Al plafó es posa cada element una sola vegada i en posar en marxa l'activitat apareixen el doble de caselles amb els elements repetits.
 
 
-[[/images/Memo1.gif]]
+[[/images/memo1.gif]]
 
 
 :*  Joc de memòria amb parelles formades per dues caselles amb contingut diferent.
 
-::Un dels elements de cada parella s'introdueix a cadascuna de les caselles del plafó i l'altre, en el mateix ordre, al plafó de contingut alternatiu que s'activa amb el botó [[/images/Memo0.gif ]]
+::Un dels elements de cada parella s'introdueix a cadascuna de les caselles del plafó i l'altre, en el mateix ordre, al plafó de contingut alternatiu que s'activa amb el botó [[/images/memo0.gif ]]
 
 
-[[/images/Memo2.gif]]
+[[/images/memo2.gif]]
 
 
 
@@ -32,5 +32,5 @@ Es poden crear tres tipus de jocs de memòria:
 ::Se selecciona la imatge des del botó Imatge del plafó i automàticament queda dividit en tantes peces com caselles tingui el plafó. En executar l'activitat cada tros de la imatge apareixerà dos cops.
 
 
-[[/images/Memo3.gif]]
+[[/images/memo3.gif]]
 

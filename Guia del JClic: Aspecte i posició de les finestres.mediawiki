@@ -6,7 +6,7 @@ Visualment, les activitats del JClic es situen en dues finestres:
 * La '''finestra de joc''', que és la zona on es desenvolupa l'activitat. És on es mostra el contingut dels plafons, que poden ser un o dos segons el tipus d'activitat i poden estar situats a qualsevol lloc de la finestra principal.
 
 
-[[/images/Finestra1.gif]]
+[[/images/finestra1.gif]]
 
 
 Tant l'una com l'altra tenen unes característiques que es poden modificar des de la pestanya '''Finestra'''. Aquesta pestanya és igual sigui quin sigui el tipus d'activitat.
@@ -15,7 +15,7 @@ Tant l'una com l'altra tenen unes característiques que es poden modificar des d
 * '''Finestra principal'''
 
 
-[[/images/Finestra2.gif]]
+[[/images/finestra2.gif]]
 
 
 : En una nova activitat les dues finestres són de color gris.
@@ -33,7 +33,7 @@ Tant l'una com l'altra tenen unes característiques que es poden modificar des d
 * '''Finestra de joc'''
 
 
-[[/images/Finestra3.gif]]
+[[/images/finestra3.gif]]
 
 
 :La finestra de joc té més opcions de configuració que la principal.
