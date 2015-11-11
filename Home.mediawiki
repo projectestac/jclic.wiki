@@ -1,5 +1,5 @@
 '''English'''
-* [[Jclic Guide|User's guide of JClic]]
+* [[JClic Guide|User's guide of JClic]]
 * [[JClic startup parameters]]
 * [[How to make a CD-ROM with JClic activities]]
 * [[How to translate JClic into your language]]
