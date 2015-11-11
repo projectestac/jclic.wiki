@@ -15,4 +15,5 @@
 **Español**
 
 -   [Guía del usuario de JClic](Guía_de_JClic "Guía de JClic")
--   [JClic Reports: Guía para desarrolladores](JClic_Reports:_Guía_para_desarrolladores "JClic Reports: Guía para desarrolladores")
+-   [JClic Reports: Guía para desarrolladores](JClic_Reports:_Gu%C3%ADa_para_desarrolladores "JClic Reports: Guía para desarrolladores")
+
