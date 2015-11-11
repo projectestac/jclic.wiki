@@ -98,7 +98,7 @@ To launch the JClic reports system with the demo data, just open this URL in you
 If all was OK, a menu will be shown. Enter on _User reports_ and click twice on _Send data..._
 You must see a page similar to this one:
 
-![JClic Reports - User report](../images/JClicUserReports.png)
+![JClic Reports - User report](images/JClicUserReports.png)
 
 You can also test _Group reports_ and _Activity reports_ to see what kind of information displays the app.
 
