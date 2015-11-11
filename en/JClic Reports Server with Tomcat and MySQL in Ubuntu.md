@@ -89,7 +89,7 @@ Finally, you can edit `jclicReports.properties` as root to match your specific s
 and password, database name, folder for log files, etc). The original file contains the default values,
 so if you have used the settings described in this document, no changes are needed.
 
-### 5. Final check
+### 5. Final checking and cleaning
 
 To launch the JClic reports system with the demo data, just open this URL in your favorite browser:
 
@@ -97,6 +97,8 @@ To launch the JClic reports system with the demo data, just open this URL in you
 
 If all was OK, a menu will be shown. Enter on _User reports_ and click twice on _Send data..._
 You must see a page similar to this one:
+
+![JClic Reports - User report](/images/JClicUserReports.png)
 
 You can also test _Group reports_ and _Activity reports_ to see what kind of information displays the app.
 
