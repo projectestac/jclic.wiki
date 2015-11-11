@@ -15,13 +15,13 @@ This guide has been tested with Ubuntu 14.04 (updated Nov. 2015), using Tomcat 7
 To install and configure JClic Reports in advanced mode just open a console in your Ubuntu and enter
 the following commands:
 
-1. Installing MySQL and Tomcat
+### 1. Installing MySQL and Tomcat
 
-    sudo apt-get install install mysql-server mysql-client libmysql-java tomcat7
+        sudo apt-get install install mysql-server mysql-client libmysql-java tomcat7
 
 A password for the MySQL `root` user will be prompted during installation. Please remember what you enter!
 
-2. Creating a MySQL database for JClic
+### 2. Creating a MySQL database for JClic
 
 We will start downloading a set of test data that can be safely deleted at the end of the setup process.
 
