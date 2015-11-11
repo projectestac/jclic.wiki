@@ -103,8 +103,6 @@ You must see a page similar to this one:
 You can also test _Group reports_ and _Activity reports_ to see what kind of information displays the app.
 
 To clear the sample data and leave the database ready for new groups and users, just go to _Group admin_,
-enter on the _Test_ group, click on _delete reports..._ and, finally, click on _delete..._ to clear the
-sample group. The database is then empty and ready to start creating your own groups and users.
-
-   
-
+enter on the _Test_ group, click on _delete reports_. This will clear all user data associated to this group.
+Finally, click on _delete_ to drop the `Test` group. The database is then empty and ready for new groups
+and users.
