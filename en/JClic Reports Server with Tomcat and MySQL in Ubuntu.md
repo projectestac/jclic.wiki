@@ -17,7 +17,7 @@ the following commands:
 
 ### 1. Installing MySQL and Tomcat
 
-        sudo apt-get install install mysql-server mysql-client libmysql-java tomcat7
+        sudo apt-get install mysql-server mysql-client libmysql-java tomcat7
 
 A password for the MySQL `root` user will be prompted during installation. Please remember what you enter!
 
@@ -31,7 +31,7 @@ We will start downloading a set of test data that can be safely deleted at the e
 This will generate the file `jclic_test_mysql.sql`
 
 The next step will be to create a database and a MySQL user authorized to operate with it. The name and
-password used in this example (currently `jclic_user` and `jclic_pwd`) can be changed with whatever you
+password used in this example (`jclic_user` and `jclic_pwd`) can be changed with whatever you
 prefer.
 
     mysql -u root -p
@@ -40,14 +40,16 @@ At this point, you will be prompted for the password of the MySQL `root` user. T
 for the MySQL console:
 
     CREATE DATABASE JClicReports;
-    GRANT ALL PRIVILEGES ON JClicReports.* TO jclic_user IDENTIFIED BY 'jclic_pwd' WITH GRANT OPTION;
+    GRANT ALL PRIVILEGES ON JClicReports.*
+    TO jclic_user IDENTIFIED BY 'jclic_pwd'
+    WITH GRANT OPTION;
     exit
 
 Now, launch again the MySQL console but as this newly created user:
 
     mysql -u jclic_user -p
 
-At this point, you will be asked for the password of `jclic_user` (in this example, `jclic_pwd`)
+At this point, you will be asked for the password for `jclic_user` (`jclic_pwd`)
 
     USE JClicReports;
     \. jclic_test_mysql.sql
@@ -62,9 +64,45 @@ A list of sample users will be shown. Then, exit MySQL:
 
     exit
 
+### 3. Configuring MySQL to work with Tomcat
 
+In order to operate with MySQL, a symlink must be created in Tomcat's `lib` folder.
 
+    cd /usr/share/tomcat7/lib
+    sudo ln -s /usr/share/java/mysql-connector-java.jar .
 
+(don't forget the whitespace and dot at the end of this command!)
+
+### 4. Deploying JClicReports in Tomcat
+
+Deploying apps in Tomcat is easy: just download and drop the `war` file in its `webapps` folder:
+
+    cd /var/lib/tomcat7/webapps
+    wget http://clic.xtec.cat/pub/reports/reports.war
+
+We will also download a configuration file:
+
+    cd /usr/share/tomcat7
+    wget http://clic.xtec.cat/pub/reports/jclicReports.properties
+
+Finally, you can edit `jclicReports.properties` as root to match your specific settings (MySQL user
+and password, database name, folder for log files, etc). The original file contains the default values,
+so if you have used the settings described in this document, no changes are needed.
+
+### 5. Final check
+
+To launch the JClic reports system with the demo data, just open this URL in your favorite browser:
+
+    http://localhost:8080/reports
+
+If all was OK, a menu will be shown. Enter on _User reports_ and click twice on _Send data..._
+You must see a page similar to this one:
+
+You can also test _Group reports_ and _Activity reports_ to see what kind of information displays the app.
+
+To clear the sample data and leave the database ready for new groups and users, just go to _Group admin_,
+enter on the _Test_ group, click on _delete reports..._ and, finally, click on _delete..._ to clear the
+sample group. The database is then empty and ready to start creating your own groups and users.
 
    
 
