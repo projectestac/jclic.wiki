@@ -50,9 +50,7 @@ You will be asked for the password of `jclic_user` (`jclic_pwd`)
 At this point, we will switch to the `JClicReports` database and proceed to import the sample data.
 
     USE JClicReports;
-    \. jclic_test_mysql.sql
-
-Please mind the `\.` and the whitespace before the file name.
+    source jclic_test_mysql.sql
 
 To check if all was fine, launch this command:
 
@@ -109,4 +107,20 @@ You can also navigate to the _Administration_ page and perform two important ope
  - To manually create all groups and users, or import it from another database. To import users, please consult the [table schema](http://clic.xtec.cat/pub/reports/JClicReports_tables_es.pdf) of JClic Reports.
 
 In most cases the second option is the best. Later, you can block the creation of new users when all students have been registered.
+
+### 6. Configuration of JClic clients
+
+The reports server is now alive, but in order to start collecting data you must instruct all JClic clients about where to send the results of the activities done by the students:
+
+* Firs of all, you must know the **IP address** (or name) of the reports server, and the port used by Tomcat (usually `8080`)
+* Start [JClic Player](http://clic.xtec.cat/jnlp/jclic/player.jnlp) from any computer connected to the local network. This can be done using the button located in the [download page](http://clic.xtec.cat/en/jclic/download.htm) of JClic, or from the shortcuts created in the desktop and the start menu when JClic is installed locally.
+* In JClic Player, go to _Tools_ >> _Settings..._ >> _Reports_ and check _Write scores to a database_. Then select _Connect to JClic report server_ and write in _Host_:
+    `xxxx:8080/reports`
+... where `xxxx` is the name or IP of the server, and `8080` is the port number used by Tomcat. Don't write "http://" nor any other prefix before the server's name or IP.
+* Confirm the changes and restart JClic Player. If all is OK, you will have to select a group, then a user from this group and, optionally, enter the user's password. When logged in, JClic player will start reporting the results of all the activities played during the session.
+* Repeat these steps in all computers where the JClic Reports System will be used.
+
+The URL used to read and manage reports from any computer will be: `http://xxxx:8080/reports` (where `xxxx` is the name or IP address of the server)
+
+
 
