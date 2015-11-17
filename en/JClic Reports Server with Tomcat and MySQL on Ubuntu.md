@@ -1,4 +1,4 @@
-## JClic Reports Server with Tomcat and MySQL in Ubuntu
+## JClic Reports Server with Tomcat and MySQL on Ubuntu
 
 [Apache Tomcat](http://jakarta.apache.org/tomcat) is a free Java application server for applications based on Servlets and JSP.
 
