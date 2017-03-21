@@ -7,7 +7,7 @@ En este documento se explica como publicar tus proyectos JClic en formato HTML5 
 ### Activación del servicio Updog
 Updog es un servicio gratuito que permite publicar tus archivos de Dropbox, haciéndolos accesibles desde cualquier ordenador o dispositivo conectado a Internet.
 Para activar el servicio:
-- Visita la web [https://updog.co] y accede con tu usuario de Dropbox.
+- Visita la web https://updog.co y accede con tu usuario de Dropbox.
 - Al acceder por primera vez se te solicitará el permiso para vincular tu cuenta de Dropbox a Updog. Esto no implica facilitar a Updog el acceso completo a todos tus archivos de Dropbox, sinó solamente a los que se encuentren en la carpeta `Aplicaciones/updog`. Haz clic en **Permitir**.
 - Haz clic en el botón **Create new site**.
 - A continuación se solicita un nombre para tu sitio web, que tendrá una dirección del tipo `http://nombresitio.updog.co`. Es conveniente elegir un nombre apropiado, ya que éste será la dirección final de tu web y una vez elegido **no se puede cambiar**. Puedes dejar en blanco el campo *Domain*, que solo utilizarás si decides registrar un dominio propio en Internet.
