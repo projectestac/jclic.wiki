@@ -9,15 +9,20 @@ UpDog es un servicio gratuito que permite publicar en Internet tus archivos de D
 Para activar el servicio:
 - Visita la web [https://updog.co] y accede con tu usuario de Dropbox o Google+.
 - Al acceder por primera vez se te solicitará el permiso para vincular tu cuenta de Dropbox a Updog. Esto no implica facilitar a Updog el acceso completo a todos tus archivos de Dropbox, sinó solamente a los que se encuentren en la carpeta `Aplicaciones/updog`. Haz clic en **Permitir**.
-- Te encontrarás con un botón **Create new site**. Haz clic en él.
-- A continuación se solicita un nombre para tu sitio web, que tendrá una dirección del tipo `http://nombre.updog.co`. Es conveniente elegir un nombre apropiado, ya que será la dirección final de tu web y una vez elegido **no se puede cambiar**. Puedes dejar en blanco el campo *Domain*, que solo utilizarás si decides registrar un dominio de Internet.
-- Una vez activado "Updog" verás que se ha creado una carpeta "Aplicaciones/updog" (o "Apps/updog") en tu Dropbox. Esta carpeta contiene a su vez otra carpeta con el nombre que hayas elegido para tu web (vamos a llamarla "nombredetuweb"). Todo lo que coloques en esta carpeta se publicará automáticamente en Internet.
+- Haz clic en el botón **Create new site**.
+- A continuación se solicita un nombre para tu sitio web, que tendrá una dirección del tipo `http://nombre-sitio.updog.co`. Es conveniente elegir un nombre apropiado, ya que será la dirección final de tu web y una vez elegido **no se puede cambiar**. Puedes dejar en blanco el campo *Domain*, que solo utilizarás si decides registrar un dominio propio en Internet.
+- Una vez activado el servicio verás que se ha creado en tu ordenador la carpeta `Dropbox/Aplicaciones/updog/nombre-sitio` (o `Dropbox/Apps/updog/nombre-sitio`). Todo lo que coloques en esta carpeta se publicará automáticamente en Internet.
+- La cuenta gratuita de Updog solo permite crear un sitio web. Si necesitas alojar diversos sitios puedes contratar el servicio "Pro".
 
-- Finalmente, exporta tu proyecto JClic a HTML5 con una versión actualizada de JClic Author, y copia la carpeta resultante (que vamos a llamar "nombredelproyecto" y normalmente estará en JClic\export) dentro de la carpeta Dropbox\Aplicaciones\updog\nombredetuweb. Espera un momento a que Dropbox se sincronice, y ya puedes acceder a las actividades desde cualquier navegador con la URL:
-https://nombredetuweb.updog.co/nombredelproyecto
+## Publicación del proyecto JClic en Internet
+- Pon en marcha JClic Author, abre el proyecto que quieres publicar y ves a **Herramientas - Nuevo: Exportar a SCORM y HTML5**. Se recomienda dejar desmarcada la casilla _Exportar también otros proyectos JClic existentes en la carpeta actual_.
+- Esto generará una carpeta `JClic/export/nombre-de-tu-proyecto` con todos los archivos necesarios para visualizar las actividades. Arrastra o copia esta carpeta dentro de `Dropbox/Aplicaciones/updog/nombre-sitio` y espera a que Dropbox sincronice el contenido.
+- A partir de este momento ya se puede acceder a tu proyecto desde cualquier ordenador o dispositivo conectado a Internet con la URL:
+`https://nombre-sitio.updog.co/nombre-proyecto`
 
-A partir de ahí ya puedes compartir el enlace directamente, y si tienes un blog o página web puedes presentar las actividades incrustadas escribiendo un código "iframe" similar a este:
+## Incrustar el proyecto en un blog o página web
+Si tienes un blog o página web puedes presentar las actividades incrustadas escribiendo un código HTML similar a este:
 
-<iframe src="https://nombredetuweb.updog.co/nombredelproyecto" width="100%" height="600" allowFullScreen="true"></iframe>
+`<iframe src="https://nombre-sitio.updog.co/nombre-proyecto" width="100%" height="700" allowFullScreen="true"></iframe>`
 
-¡Espero que funcione!
+Puedes jugar con los valores `width` y `height` hasta obtener el tamaño deseado. En el ejemplo, el player HTML5 ocupará toda la anchura disponible y tendrá una altura de 700 píxels.
