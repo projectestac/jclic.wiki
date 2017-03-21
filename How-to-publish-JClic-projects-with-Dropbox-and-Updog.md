@@ -7,7 +7,7 @@ This document explains how to publish your JClic projects in HTML5 format using 
 ### Activation of the Updog service
 UpDog is a free service that allows you to publish your Dropbox files, making them accessible to any computer or device connected to the Internet.
 To activate the service:
-- Vist (https://updog.co) and log-in with your Dropbox account.
+- Visit https://updog.co and log-in with your Dropbox account.
 - When you log in for the first time, you will be asked for permission to link your Dropbox account to Updog. This does not imply giving Updog full access to all your Dropbox files, but only to those in the `Apps/Updog` folder. Click on **Allow**.
 - Click on **Create new site**.
 - Next, you must provide a name for your web site, which will have an address like `http://site-name.updog.co`. It's convenient to choose an appropriate name, since it will be the final address of your webs site and once chosen **cannot be changed**. Leave blank the *Domain* field, used only if you decide to register your own Internet domain.
