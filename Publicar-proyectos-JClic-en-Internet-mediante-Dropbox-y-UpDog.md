@@ -27,6 +27,6 @@ Si tienes un blog o página web puedes incluir las actividades en él escribiend
 
 Puedes jugar con los valores `width` y `height` hasta obtener el tamaño deseado. En el ejemplo, el player HTML5 ocupará toda la anchura disponible y tendrá una altura de 700 píxels.
 
-Para añadir otro proyecto a to sitio web solo tienes que exportarlo a HTML5 con JClic Author, arrastrar la carpeta resultante desde `JClic/export` a `Dropbox/updog/nombresitio` y esperar a que se sincronice. El único límite será la capacidad de tu cuenta de Dropbox.
+Para añadir otro proyecto a tu sitio web solo tienes que exportarlo a HTML5 con JClic Author, arrastrar la carpeta resultante desde `JClic/export` a `Dropbox/updog/nombresitio` y esperar a que se sincronice. El único límite será la capacidad de tu cuenta de Dropbox.
 
-Próximamente explicaremos como crear una página principal del tu sitio que actúe como índice de los diversos proyectos publicados.
+Próximamente explicaremos como crear una página principal del tu sitio que actúe como índice de los proyectos publicados y facilite compartirlos en blogs, plataformas educativas y redes sociales.
