@@ -26,3 +26,7 @@ If you have a blog or website, you can play the activities embedded on it by wri
 `<iframe src="https://site-name.updog.co/project-name" width="100%" height="700" allowFullScreen="true"></iframe>`
 
 You can play with the `width` and `height` values until you get the desired size. In the example, the HTML5 player will occupy all the available width and will have an height of 700 pixels.
+
+To add more projects to your site just export them to HTML5 with JClic Author, drag the resulting folder from `JClic/export` to `Dropbox/updog/sitename` and wait for the folder to be synchronized. The only limit is the capacity of your Dropbox account.
+
+Soon we'll explain how to create a homepage of your site that will act as a index of the published projects, making it easier to share them on blogs, educational platforms and social networks.
