@@ -1,5 +1,8 @@
 En este documento se explica como publicar tus proyectos JClic en formato HTML5 utilizando una cuenta de [Dropbox](https://db.tt/nhYlxDNI) y el servicio [Updog](https://updog.co).
 
+### Aviso
+JClic no tiene ninguna relación con Dropbox ni con UpDog. Después de evaluar diversas soluciones de publicación web, nos ha parecido que la combinación Dropbox+UpDog es una de las más sencillas y económicas (es gratuita si se requiere un único sitio web). No podemos garantizar que los servicios aquí descritos se mantengan en el tiempo.
+
 ### Requisitos previos
 - Tener instalada una versión actualizada del programa [JClic Author](http://clic.xtec.cat/es/jclic/download.htm) en un ordenador con Linux, Mac o Windows.
 - Disponer de una cuenta de usuario de Dropbox sincronizada en el ordenador. Si no tienes Dropbox puedes utilizar [este enlace](https://db.tt/nhYlxDNI) para solicitalo gratuitamente.
@@ -10,7 +13,7 @@ Para activar el servicio:
 - Visita la web https://updog.co y accede con tu usuario de Dropbox.
 - Al acceder por primera vez se te solicitará el permiso para vincular tu cuenta de Dropbox a Updog. Esto no implica facilitar a Updog el acceso completo a todos tus archivos de Dropbox, sinó solamente a los que se encuentren en la carpeta `Aplicaciones/updog`. Haz clic en **Permitir**.
 - Haz clic en el botón **Create new site**.
-- A continuación se solicita un nombre para tu sitio web, que tendrá una dirección del tipo `http://nombresitio.updog.co`. Es conveniente elegir un nombre apropiado, ya que éste será la dirección final de tu web y una vez elegido **no se puede cambiar**. Puedes dejar en blanco el campo *Domain*, que solo utilizarás si decides registrar un dominio propio en Internet.
+- A continuación se solicita un nombre para tu sitio web, que tendrá una dirección del tipo `http://nombresitio.updog.co`. Es conveniente elegir un nombre apropiado, ya que formará parte de la dirección final de tu web y una vez elegido **no se puede cambiar**. Puedes dejar en blanco el campo *Domain*, que solo utilizarás si decides registrar un dominio propio en Internet.
 - Una vez activado el servicio se creará en tu ordenador la carpeta `Dropbox/Aplicaciones/updog/nombresitio` (o `Dropbox/Apps/updog/nombresitio`). Todos los archivos que coloques en esta carpeta se publicarán de manera automática en Internet.
 - La cuenta gratuita de Updog solamente permite crear un sitio web. Si necesitas alojar diversos sitios puedes contratar el servicio "Pro".
 
