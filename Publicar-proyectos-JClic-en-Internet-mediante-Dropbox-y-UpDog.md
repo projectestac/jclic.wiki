@@ -1,7 +1,7 @@
 En este documento se explica como publicar tus proyectos JClic en formato HTML5 utilizando una cuenta de [Dropbox](https://db.tt/nhYlxDNI) y el servicio [Updog](https://updog.co).
 
 ### Aviso
-JClic no tiene ninguna relación con Dropbox ni con UpDog. Después de evaluar diversas soluciones de publicación web, nos ha parecido que la combinación Dropbox+UpDog es una de las más sencillas y económicas (es gratuita si se requiere un único sitio web). No podemos garantizar que los servicios aquí descritos se mantengan en el tiempo.
+JClic no tiene ninguna relación con Dropbox ni con UpDog. Después de evaluar diversas soluciones de publicación web, nos ha parecido que la combinación _Dropbox + UpDog_ es una de las más sencillas y económicas (de hecho, es gratuita si se requiere un único sitio web). No podemos garantizar que los servicios aquí descritos se mantengan en el tiempo.
 
 ### Requisitos previos
 - Tener instalada una versión actualizada del programa [JClic Author](http://clic.xtec.cat/es/jclic/download.htm) en un ordenador con Linux, Mac o Windows.
