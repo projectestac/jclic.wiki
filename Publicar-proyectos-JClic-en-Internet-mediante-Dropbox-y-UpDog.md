@@ -17,12 +17,14 @@ Para activar el servicio:
 - Una vez activado el servicio se creará en tu cuenta de Dropbox la carpeta `Aplicaciones/updog/nombresitio` (o `Apps/updog/nombresitio`). Todos los archivos que coloques en esta carpeta se publicarán de manera automática en Internet.
 - La cuenta gratuita de Updog solamente permite crear un sitio web. Si necesitas alojar diversos sitios puedes contratar el servicio "Pro".
 
-NOTA: Updog permite también utilizar un usuario de Google, pero en este caso solicita acceso completo (incluyendo modificación y borrado) a TODOS los documentos almacenados en la cuenta de Google Drive, lo que supone un riesgo de seguridad importante. Utilizando Dropbox garantizamos que el acceso estará restringido únicamente a los archivos de la carpeta Updog.
+__NOTA__: Updog permite también utilizar un usuario Google, pero en este caso te solicitará acceso completo (incluyendo modificación y borrado) a TODOS los documentos almacenados en tu Google Drive, lo que puede suponer un riesgo de seguridad importante. Utilizando Dropbox garantizamos que el acceso se concede únicamente a los documentos ubicados en la carpeta `Aplicaciones/updog`.
 
 ## Publicación del proyecto JClic en Internet
 - Pon en marcha JClic Author, abre el proyecto que deseas publicar y activa el menú **Archivo - Exportar a HTML5...**. Se recomienda dejar desmarcada la casilla _Exportar también otros proyectos JClic existentes en la carpeta actual_.
-- Esta operación generará la carpeta `JClic/export/nombreproyecto` con todos los archivos necesarios para visualizar las actividades. Arrastra o copia esta carpeta dentro de `Dropbox/Aplicaciones/updog/nombresitio` y espera a que Dropbox sincronice el contenido. Esta operación puede hacerse también mediante la interfaz web de Dropbox: basta con identificarse en https://dropbox.com, navegar por el árbol de carpetas hasta llegar a `Aplicaciones - updog - nombresitio`, y soltar ahí la carpeta carpeta de exportación de nuestro proyecto, arrastrándola desde el administrador de archivos.
-- A partir de este momento ya se puede acceder a tu proyecto desde cualquier ordenador o dispositivo conectado a Internet con la URL:
+- Esta operación generará la carpeta `JClic/export/nombreproyecto` con todos los archivos necesarios para visualizar las actividades. Arrastra o copia esta carpeta dentro de `Dropbox/Aplicaciones/updog/nombresitio` y espera a que Dropbox sincronice el contenido.
+ 
+   La publicación de la carpeta puede hacerse también mediante la interfaz web de Dropbox: basta con identificarse en [Dropbox](https://dropbox.com), navegar por el árbol de directorios hasta llegar a `Aplicaciones - updog - nombresitio`, y soltar ahí la carpeta carpeta de exportación de nuestro proyecto, arrastrándola desde el administrador de archivos.
+- A partir de este momento ya se puede acceder a tu proyecto desde cualquier ordenador o dispositivo conectado a Internet mediante la URL:
 `https://nombresitio.updog.co/nombreproyecto`
 
 ## Incrustar el proyecto en un blog o página web
