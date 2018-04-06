@@ -5,7 +5,7 @@ JClic no tiene ninguna relación con Dropbox ni con UpDog. Después de evaluar d
 
 ### Requisitos previos
 - Tener instalada una versión actualizada del programa [JClic Author](http://clic.xtec.cat/es/jclic/download.htm) en un ordenador con Linux, Mac o Windows.
-- Disponer de una cuenta de usuario de Dropbox sincronizada en el ordenador. Si no tienes Dropbox puedes utilizar [este enlace](https://db.tt/nhYlxDNI) para solicitalo gratuitamente.
+- Disponer de una cuenta de usuario de Dropbox. Si no tienes Dropbox puedes utilizar [este enlace](https://db.tt/nhYlxDNI) para solicitalo gratuitamente.
 
 ### Activación del servicio Updog
 Updog es un servicio gratuito que permite publicar tus archivos de Dropbox, haciéndolos accesibles desde cualquier ordenador o dispositivo conectado a Internet.
@@ -14,12 +14,14 @@ Para activar el servicio:
 - Al acceder por primera vez se te solicitará el permiso para vincular tu cuenta de Dropbox a Updog. Esto no implica facilitar a Updog el acceso completo a todos tus archivos de Dropbox, sinó solamente a los que se encuentren en la carpeta `Aplicaciones/updog`. Haz clic en **Permitir**.
 - Haz clic en el botón **Create new site**.
 - A continuación se solicita un nombre para tu sitio web, que tendrá una dirección del tipo `http://nombresitio.updog.co`. Es conveniente elegir un nombre apropiado, ya que formará parte de la dirección final de tu web y una vez elegido **no se puede cambiar**. Puedes dejar en blanco el campo *Domain*, que solo utilizarás si decides registrar un dominio propio en Internet.
-- Una vez activado el servicio se creará en tu ordenador la carpeta `Dropbox/Aplicaciones/updog/nombresitio` (o `Dropbox/Apps/updog/nombresitio`). Todos los archivos que coloques en esta carpeta se publicarán de manera automática en Internet.
+- Una vez activado el servicio se creará en tu cuenta de Dropbox la carpeta `Aplicaciones/updog/nombresitio` (o `Apps/updog/nombresitio`). Todos los archivos que coloques en esta carpeta se publicarán de manera automática en Internet.
 - La cuenta gratuita de Updog solamente permite crear un sitio web. Si necesitas alojar diversos sitios puedes contratar el servicio "Pro".
 
+NOTA: Updog permite también utilizar un usuario de Google, pero en este caso solicita acceso completo (incluyendo modificación y borrado) a TODOS los documentos almacenados en la cuenta de Google Drive, lo que supone un riesgo de seguridad importante. Utilizando Dropbox garantizamos que el acceso estará restringido únicamente a los archivos de la carpeta Updog.
+
 ## Publicación del proyecto JClic en Internet
-- Pon en marcha JClic Author, abre el proyecto que deseas publicar y activa el menú **Herramientas - Nuevo: Exportar a SCORM y HTML5**. Se recomienda dejar desmarcada la casilla _Exportar también otros proyectos JClic existentes en la carpeta actual_.
-- Esta operación generará la carpeta `JClic/export/nombreproyecto` con todos los archivos necesarios para visualizar las actividades. Arrastra o copia esta carpeta dentro de `Dropbox/Aplicaciones/updog/nombresitio` y espera a que Dropbox sincronice el contenido.
+- Pon en marcha JClic Author, abre el proyecto que deseas publicar y activa el menú **Archivo - Exportar a HTML5...**. Se recomienda dejar desmarcada la casilla _Exportar también otros proyectos JClic existentes en la carpeta actual_.
+- Esta operación generará la carpeta `JClic/export/nombreproyecto` con todos los archivos necesarios para visualizar las actividades. Arrastra o copia esta carpeta dentro de `Dropbox/Aplicaciones/updog/nombresitio` y espera a que Dropbox sincronice el contenido. Esta operación puede hacerse también mediante la interfaz web de Dropbox: basta con identificarse en https://dropbox.com, navegar por el árbol de carpetas hasta llegar a `Aplicaciones - updog - nombresitio`, y soltar ahí la carpeta carpeta de exportación de nuestro proyecto, arrastrándola desde el administrador de archivos.
 - A partir de este momento ya se puede acceder a tu proyecto desde cualquier ordenador o dispositivo conectado a Internet con la URL:
 `https://nombresitio.updog.co/nombreproyecto`
 
@@ -32,4 +34,4 @@ Puedes jugar con los valores `width` y `height` hasta obtener el tamaño deseado
 
 Para añadir otro proyecto a tu sitio web solo tienes que exportarlo a HTML5 con JClic Author, arrastrar la carpeta resultante desde `JClic/export` a `Dropbox/updog/nombresitio` y esperar a que se sincronice. El único límite será la capacidad de tu cuenta de Dropbox.
 
-Próximamente explicaremos como crear una página principal del tu sitio que actúe como índice de los proyectos publicados y facilite compartirlos en blogs, plataformas educativas y redes sociales.
+Si tienes conocimientos básicos de HTML podrás personalizar la página principal de tu sitio (archivo `index.html` en `Dropbox/Aplicaciones/updog/nombresitio`) para que actúe como índice de los proyectos publicados y facilite compartirlos en blogs, plataformas educativas y redes sociales.
