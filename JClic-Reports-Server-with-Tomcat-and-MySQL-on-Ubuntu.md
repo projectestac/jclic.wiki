@@ -1,6 +1,6 @@
-## JClic Reports Server with Tomcat and MySQL on Ubuntu
+## JClic Reports Server with Tomcat and MySQL on Linux, Windows and MacOS
 
-# UPDATED 18-Jan-2019
+## UPDATED 18 January 2019
 
 We have now a [Docker](https://www.docker.com/) image for JClic Reports, so manual deploying is no longer needed!
 
