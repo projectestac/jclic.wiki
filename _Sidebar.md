@@ -9,6 +9,7 @@
 
 ### Català
 - [Guia de l'usuari del JClic](Guia_del_JClic)
+- [Espai per a projectes JClic dels usuaris a XTEC.CAT](Espai-per-a-projectes-JClic-dels-usuaris-a-XTEC.CAT)
 - [Publicar projectes JClic a Internet amb Netlify](Publicar-projectes-JClic-a-Internet-amb-Netlify)
 
 ### Español
