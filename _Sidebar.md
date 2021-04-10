@@ -1,4 +1,4 @@
-##Contents
+## Contents
 ### English
 - [User's guide of JClic](JClic_Guide)
 - [JClic startup parameters](JClic_startup_parameters)
