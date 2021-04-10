@@ -4,7 +4,7 @@
 - [[How to make a CD-ROM with JClic activities]]
 - [[How to translate JClic into your language]]
 - [[JClic Reports Server with Tomcat and MySQL on Linux, Windows and Mac OS|JClic Reports Server with Tomcat and MySQL on Ubuntu]]
-- [[How to publish JClic projects with Dropbox and Updog]]
+- [[Publish JClic projects on Internet with Netlify]]
 
 ### Català
 - [[Guia de l'usuari del JClic|Guia del JClic]]
