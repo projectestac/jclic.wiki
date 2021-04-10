@@ -8,6 +8,7 @@
 
 ### Català
 - [[Guia de l'usuari del JClic|Guia del JClic]]
+- [[Publicar projectes JClic a Internet amb Netlify]]
 
 ### Español
 - [[Guía del usuario de JClic|Guía de JClic]]
