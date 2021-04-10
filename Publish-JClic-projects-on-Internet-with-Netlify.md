@@ -1,6 +1,4 @@
-[Netlify](https://netlify.com) is a very powerful web content hosting service, with many options that allow you to develop projects of all kinds.
-
-Netlify currently offers (April 2021) a [free plan](https://www.netlify.com/pricing/) for personal projects, which will surely be enough to publish your JClic activities.
+[Netlify](https://netlify.com) is a very powerful web content hosting service, with many options that allow you to develop projects of all kinds. It currently offers a [free plan](https://www.netlify.com/pricing/) for personal projects, which will surely be enough to publish your JClic activities.
 
 ## JClic project publication process in Netlify
 The process to publish a JClic project on Netlify is very simple and only requires three steps:
