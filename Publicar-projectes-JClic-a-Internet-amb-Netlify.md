@@ -1,5 +1,7 @@
 Netlify és un servei d'allotjament de continguts web molt potent, amb moltíssimes opcions que permeten desenvolupar projectes de tot tipus. Actualment ofereix una modalitat d'[ús gratuït](https://www.netlify.com/pricing/) per a projectes personals, que segurament serà suficient per publicar les vostres activitats JClic.
 
+__NOTA:__ Si treballeu com a docents a Catalunya probablement us serà més senzill utilitzar l'[espai per a projectes JClic dels usuaris a XTEC.CAT](https://github.com/projectestac/jclic/wiki/Espai-per-a-projectes-JClic-dels-usuaris-a-XTEC.CAT).
+
 ## Procés de publicació de projectes JClic a Netlify
 
 El procés per a publicar un projecte JClic a Netlify és molt senzill i només requereix tres passos:
