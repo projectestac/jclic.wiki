@@ -1,6 +1,4 @@
-[Netlify](https://netlify.com) es un servicio de alojamiento de contenidos web muy potente, con muchísimas opciones que permiten desarrollar proyectos de todo tipo.
-
-Netlify ofrece actualmente (abril de 2021) una [modalidad de uso gratuito](https://www.netlify.com/pricing/) para proyectos personales, que seguramente será suficiente para publicar vuestras actividades JClic.
+[Netlify](https://netlify.com) es un servicio de alojamiento de contenidos web muy potente, con muchísimas opciones que permiten desarrollar proyectos de todo tipo. Actualmente ofrece una [modalidad de uso gratuito para proyectos personales](https://www.netlify.com/pricing/), que seguramente será suficiente para publicar vuestras actividades JClic.
 
 ## Proceso de publicación de proyectos JClic en Netlify
 
