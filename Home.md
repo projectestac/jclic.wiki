@@ -12,4 +12,4 @@
 ### Español
 - [[Guía del usuario de JClic|Guía de JClic]]
 - [[Guía de JClic Reports para desarrolladores]]
-- [[Publicar proyectos JClic en Internet mediante Dropbox y UpDog]]
+- [[Publicar proyectos JClic en Internet mediante Netlify]]
