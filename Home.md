@@ -10,6 +10,7 @@
 - [[Guia de l'usuari del JClic|Guia del JClic]]
 - [[Espai per a projectes JClic dels usuaris a XTEC.CAT]]
 - [[Publicar projectes JClic a Internet amb Netlify]]
+- [[Publicar projectes JClic a Cloudflare]]
 
 ### Español
 - [[Guía del usuario de JClic|Guía de JClic]]
